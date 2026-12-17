@@ -45,10 +45,11 @@ type I18N struct {
 }
 
 type Service struct {
-	Img string    `json:"img"`
-	En  [2]string `json:"en"`
-	Ru  [2]string `json:"ru"`
-	Kk  [2]string `json:"kk"`
+	Img  string    `json:"img"`
+	Imgs []string  `json:"imgs,omitempty"` // several photos shown in turn in the card (app.js)
+	En   [2]string `json:"en"`
+	Ru   [2]string `json:"ru"`
+	Kk   [2]string `json:"kk"`
 }
 
 func loadI18N(siteDir string) (*I18N, error) {
@@ -148,12 +149,22 @@ func (p *seoPage) Directions() []string {
 	}
 	return out
 }
-func (p *seoPage) History() [][2]string { return p.i.History[p.Lang] }
-func (p *seoPage) FAQ() [][2]string     { return faqIn(p.i, p.C, p.Lang) }
-func (p *seoPage) Featured() []Film     { return featured(p.C.Films) }
-func (p *seoPage) TopTeam() []Person    { return p.C.Team[:min(12, len(p.C.Team))] }
-func (p *seoPage) Stars() string        { return strings.Join(p.i.Stars[p.Lang], ", ") }
-func (p *seoPage) Social() any          { return social }
+func (p *seoPage) History() [][2]string {
+	r := live(p.C, p.Lang)
+	var out [][2]string
+	for _, h := range p.i.History[p.Lang] {
+		out = append(out, [2]string{h[0], r.Replace(h[1])})
+	}
+	return out
+}
+func (p *seoPage) StuntPerformers() int  { return stuntPerformers }
+func (p *seoPage) Horses() int           { return horses }
+func (p *seoPage) ProjectsTotal() string { return projectsTotal }
+func (p *seoPage) FAQ() [][2]string      { return faqIn(p.i, p.C, p.Lang) }
+func (p *seoPage) Featured() []Film      { return featured(p.C.Films) }
+func (p *seoPage) TopTeam() []Person     { return p.C.Team[:min(12, len(p.C.Team))] }
+func (p *seoPage) Stars() string         { return strings.Join(p.i.Stars[p.Lang], ", ") }
+func (p *seoPage) Social() any           { return social }
 func (p *seoPage) Tel(phone string) template.URL {
 	return template.URL("tel:" + strings.Map(func(r rune) rune {
 		if r == '+' || (r >= '0' && r <= '9') {
@@ -371,10 +382,26 @@ func (a *App) jsonLD(p *seoPage) map[string]any {
 
 // ---------- shared content helpers ----------
 
-// faqIn fills {projects}, {base}, {phones}, {email} with live content (same rule as app.js).
+// Figures shown in the stats, confirmed by the founder. Keep in sync with assets/app.js.
+// The team page lists more people (coordinators, horse masters and riggers too),
+// and the projects page lists only part of the projects.
+const (
+	stuntPerformers = 73
+	horses          = 43
+	projectsTotal   = "150+"
+)
+
+// teamSize counts the people on the team page: the team plus the founder.
+func teamSize(c Content) int { return len(c.Team) + 1 }
+
+// live fills {projects}, {base}, {phones}, {email} with live content (same rule as app.js).
+func live(c Content, lang string) *strings.Replacer {
+	return strings.NewReplacer("{projects}", strconv.Itoa(len(c.Films)),
+		"{base}", c.Contacts.Base.In(lang), "{phones}", strings.Join(c.Contacts.Phones, ", "), "{email}", c.Contacts.Email)
+}
+
 func faqIn(i *I18N, c Content, lang string) [][2]string {
-	r := strings.NewReplacer("{projects}", strconv.Itoa(len(c.Films)), "{base}", c.Contacts.Base.In(lang),
-		"{phones}", strings.Join(c.Contacts.Phones, ", "), "{email}", c.Contacts.Email)
+	r := live(c, lang)
 	var out [][2]string
 	for _, qa := range i.FAQ[lang] {
 		out = append(out, [2]string{qa[0], r.Replace(qa[1])})
@@ -504,8 +531,8 @@ func (a *App) llms(full bool) http.HandlerFunc {
 			feat = append(feat, f.TitleIn("en")+" ("+strconv.Itoa(f.Year)+")")
 		}
 		fmt.Fprintf(&b, "- Founded: 2000, Kazakhstan\n- Founder: %s — %s\n", c.Founder.Name.In("en"), c.Founder.Role.In("en"))
-		fmt.Fprintf(&b, "- Team on the site: %d people (stunt coordinators, stunt performers, horse masters, riggers)\n", len(c.Team)+1)
-		fmt.Fprintf(&b, "- Training base: %s\n- Projects: %d films and series, including %s\n", c.Contacts.Base.In("en"), len(c.Films), strings.Join(feat, ", "))
+		fmt.Fprintf(&b, "- Team: %d stunt performers and %d trained stunt horses; %d people on the team page (stunt coordinators, stunt performers, horse masters, riggers)\n", stuntPerformers, horses, teamSize(c))
+		fmt.Fprintf(&b, "- Training base: %s\n- Projects: %s films and series (%d listed on the site), including %s\n", c.Contacts.Base.In("en"), projectsTotal, len(c.Films), strings.Join(feat, ", "))
 		fmt.Fprintf(&b, "- Worked with: %s\n- Services: %s\n", strings.Join(i.Stars["en"], ", "), strings.Join(servicesTitles(i, "en"), ", "))
 		fmt.Fprintf(&b, "- Contacts: %s; %s\n\n## Pages\n\n", strings.Join(c.Contacts.Phones, ", "), c.Contacts.Email)
 		descs := map[string]string{"home": "overview", "about": "history, services, training base, FAQ", "team": "founder and full team with roles",

@@ -304,12 +304,19 @@ func TestSEOPages(t *testing.T) {
 		}
 	}
 	_, about := get(t, srv.URL+"/about?lang=ru")
-	for _, want := range []string{"FAQPage", "Кто основал Nomad Stunts?", "Всего проектов — 81", "Алматинская область", "+7 701 715 26 44", "<title>О Nomad Stunts"} {
+	for _, want := range []string{"FAQPage", "Кто основал Nomad Stunts?", "Более 150 проектов", "Алматинская область", "+7 701 715 26 44", "+7 707 407 58 76",
+		"<title>О Nomad Stunts", "это 73 каскадёра", "43 обученные трюковые лошади"} {
 		if !strings.Contains(about, want) {
 			t.Errorf("about ru: missing %q", want)
 		}
 	}
-	if strings.Contains(about, "{phones}") || strings.Contains(about, "#ZgotmplZ") {
+	_, home := get(t, srv.URL+"/?lang=ru")
+	for _, want := range []string{"<li>73 — Каскадёра", "<li>43 — ", "<li>150&#43; — ", "Международная команда"} { // html/template escapes "+"
+		if !strings.Contains(home, want) {
+			t.Errorf("home ru stats: missing %q", want)
+		}
+	}
+	if strings.Contains(about, "{phones}") || strings.Contains(about, "{team}") || strings.Contains(about, "#ZgotmplZ") {
 		t.Error("about: unfilled placeholder or unsafe URL in output")
 	}
 	_, team := get(t, srv.URL+"/team")

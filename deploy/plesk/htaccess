@@ -1,0 +1,14 @@
+# Nomad Stunts on Plesk shared hosting: the Go program runs as CGI (see server/README.md).
+# nginx serves files that exist (assets, photos, uploads); every other request reaches Apache
+# and goes to cgi-bin/nomad.cgi: pages, /assets/data.js, robots.txt, sitemap.xml, llms.txt, /admin.
+Options -Indexes
+DirectoryIndex disabled
+
+RewriteEngine On
+# the program itself (internal redirects come back through these rules) and certificate checks
+RewriteRule ^cgi-bin/ - [L]
+RewriteRule ^\.well-known/ - [L]
+# real files are served as they are
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteRule ^ /cgi-bin/nomad.cgi [L]

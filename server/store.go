@@ -98,6 +98,8 @@ var snapshotName = regexp.MustCompile(`^content-\d{8}-\d{6}\.\d{3}\.json$`)
 
 // Store keeps Content in memory and in DATA_DIR/content.json.
 // Every save first copies the previous file into history/, so any edit can be undone.
+// Writes take a lock on DATA_DIR/.lock and re-read the file first, so several processes
+// (CGI mode: one per request) can share the data dir without losing each other's saves.
 type Store struct {
 	mu      sync.RWMutex
 	dir     string
@@ -112,6 +114,11 @@ func OpenStore(dir, seedJS string) (*Store, error) {
 		return nil, err
 	}
 	s := &Store{dir: dir}
+	unlock, err := lockFile(s.lockPath())
+	if err != nil {
+		return nil, err
+	}
+	defer unlock()
 	raw, err := os.ReadFile(s.path())
 	if errors.Is(err, os.ErrNotExist) {
 		if raw, err = readDataJS(seedJS); err != nil {
@@ -141,7 +148,8 @@ func OpenStore(dir, seedJS string) (*Store, error) {
 	return s, nil
 }
 
-func (s *Store) path() string { return filepath.Join(s.dir, "content.json") }
+func (s *Store) path() string     { return filepath.Join(s.dir, "content.json") }
+func (s *Store) lockPath() string { return filepath.Join(s.dir, ".lock") }
 
 // Get returns a deep copy, so callers can't mutate the live content.
 func (s *Store) Get() Content {
@@ -168,6 +176,20 @@ func (s *Store) DataJS() []byte {
 func (s *Store) Update(fn func(*Content) error) error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
+	unlock, err := lockFile(s.lockPath())
+	if err != nil {
+		return err
+	}
+	defer unlock()
+	raw, err := os.ReadFile(s.path()) // another process may have saved since this one loaded
+	if err != nil {
+		return err
+	}
+	var cur Content
+	if err := json.Unmarshal(raw, &cur); err != nil {
+		return fmt.Errorf("%s: %w", s.path(), err)
+	}
+	s.set(cur)
 	c := clone(s.content)
 	if err := fn(&c); err != nil {
 		return err

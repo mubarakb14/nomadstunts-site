@@ -140,19 +140,30 @@ function reel(el){
   bindPosters(tr);
 }
 function marquee(el){ const s = STARS[lang].map(x=>`${esc(x)}<i>&#9670;</i>`).join(''); el.innerHTML = `<div>${s+s}</div>`; el.setAttribute('aria-label',t('worked')); }
-function serviceCards(el){ el.innerHTML = SERVICES.map(s=>`<article class="card rv"><h3>${s[lang][0]}</h3><div class="ph"><img src="${img(s.img)}" alt="" loading="lazy"></div><p>${s[lang][1]}</p></article>`).join(''); }
-// FAQ answers can use live content: {projects}, {base}, {phones}, {email}
+// a service with several photos (imgs) shows them in turn
+let cardTimer;
+function serviceCards(el){
+  el.innerHTML = SERVICES.map(s=>{ const ims = s.imgs || [s.img];
+    return `<article class="card rv"><h3>${s[lang][0]}</h3><div class="ph${ims.length>1?' multi':''}">${ims.map((p,i)=>`<img src="${img(p)}" alt="" loading="lazy"${i?'':' class="on"'}>`).join('')}</div><p>${s[lang][1]}</p></article>`; }).join('');
+  clearInterval(cardTimer);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !$('.ph.multi',el)) return;
+  cardTimer = setInterval(()=>$$('.ph.multi',el).forEach(ph=>{ const a=[...ph.children], i=a.findIndex(x=>x.classList.contains('on')); a[i].classList.remove('on'); a[(i+1)%a.length].classList.add('on'); }), 4000);
+}
+// FAQ and history texts can use live content: {projects}, {base}, {phones}, {email}
 const fill = s => s.replace(/\{(projects|base|phones|email)\}/g, (_,k) => esc({projects:D.films.length, base:L(C.base), phones:(C.phones||[]).join(', '), email:C.email||''}[k]));
+// Figures confirmed by the founder (keep in sync with server/seo.go). The team page lists more people
+// (coordinators, horse masters, riggers too); the projects page lists only part of the projects.
+const STUNT_PERFORMERS = 73, HORSES = 43, PROJECTS_TOTAL = '150+';
 function faq(el){
   if (!el) return;
   el.innerHTML = ((I18N.faq||{})[lang]||[]).map(([q,a])=>`<details class="rv"><summary>${esc(q)}</summary><p>${fill(esc(a))}</p></details>`).join('');
 }
-function timeline(el){ el.innerHTML = HISTORY[lang].map(([y,x])=>`<li class="rv"><b>${y}</b><p>${x}</p></li>`).join(''); }
-function stats(el){ el.innerHTML = `<div class="stat"><b>2000</b><span>${t('st1')}</span></div><div class="stat"><b>86</b><span>${t('st2')}</span></div><div class="stat"><b>40</b><span>${t('st3')}</span></div><div class="stat"><b>${D.films.length}+</b><span>${t('st4')}</span></div>`; }
+function timeline(el){ el.innerHTML = HISTORY[lang].map(([y,x])=>`<li class="rv"><b>${y}</b><p>${fill(x)}</p></li>`).join(''); }
+function stats(el){ el.innerHTML = `<div class="stat"><b>2000</b><span>${t('st1')}</span></div><a class="stat" href="team"><b>${STUNT_PERFORMERS}</b><span>${t('st2')}</span></a><div class="stat"><b>${HORSES}</b><span>${t('st3')}</span></div><a class="stat" href="projects"><b>${PROJECTS_TOTAL}</b><span>${t('st4')}</span></a>`; }
 function founderBlock(el){
   el.innerHTML = `<div class="img" role="img" aria-label="${esc(fullName(D.founder))}"></div>
   <div class="txt rv in"><div class="eyebrow">${t('f_eye')}</div><h2 class="h">${esc(fullName(D.founder))}</h2><p>${t('f_p')}</p>
-  <div class="awards"><span>Taurus World Stunt Awards 2020</span><span>${t('aw2')}</span><span>${t('aw3')}</span><span>Hitz International</span></div>
+  <div class="awards"><span>Taurus World Stunt Awards 2020</span><span>${t('aw2')}</span><span>${t('aw3')}</span><span>${t('aw4')}</span><span>Hitz International</span></div>
   <button class="btn" data-founder>${t('profile')}</button></div>`;
   $('[data-founder]',el).onclick=()=>personModal(D.founder,true);
 }

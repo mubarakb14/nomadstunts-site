@@ -9,7 +9,6 @@
       <label class="check"><input type="checkbox" name="role_{{.Key}}" value="1"{{if has $p.Roles .Key}} checked{{end}}> {{.Label}}</label>{{end}}
     </div>
   </fieldset>
-  {{template "l10n" dict "name" "h" "label" "Награды и достижения (необязательно)" "v" .Data.Hon "area" true "rows" 3}}
   {{template "photo" dict "name" "photo" "label" "Фото" "src" .Data.Img "required" (eq .Data.ID "new") "hint" "Вертикальное 4:5, на тёмном фоне."}}
   <button class="btn" data-busy="Сохраняю…">Сохранить</button>
 </form>

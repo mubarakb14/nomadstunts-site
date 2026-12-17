@@ -42,7 +42,7 @@ func (a *App) Routes() http.Handler {
 	mux.HandleFunc("GET /sitemap.xml", a.sitemap)
 	mux.HandleFunc("GET /llms.txt", a.llms(false))
 	mux.HandleFunc("GET /llms-full.txt", a.llms(true))
-	mux.Handle("GET /media/", a.files(filepath.Join(a.cfg.DataDir, "media"), "/media/", true))
+	mux.Handle("GET /media/", a.files(a.cfg.MediaDir, "/media/", true))
 	mux.Handle("GET /admin/static/", http.StripPrefix("/admin/static/", http.FileServerFS(static)))
 	mux.HandleFunc("GET /admin", func(w http.ResponseWriter, r *http.Request) { http.Redirect(w, r, "/admin/", http.StatusFound) })
 	mux.HandleFunc("GET /admin/login", a.loginPage)
@@ -127,6 +127,10 @@ func (a *App) site() http.Handler {
 	assets := a.files(a.cfg.SiteDir, "/", false)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := path.Clean("/" + r.URL.Path)
+		if to, ok := legacyURL(p); ok {
+			http.Redirect(w, r, to, http.StatusMovedPermanently)
+			return
+		}
 		switch {
 		case strings.Contains(p, "/."):
 			http.NotFound(w, r)
@@ -156,6 +160,38 @@ func (a *App) site() http.Handler {
 	})
 }
 
+// legacyURL maps addresses of the previous nomadstunts.com (PHP site: /en/, /ru/films/…,
+// /ru/team/kaskadery/, /en/page/contacts) to the new pages in the same language, so old
+// links, bookmarks, search results and the browsers' cached "/ → /en/" redirect keep working.
+func legacyURL(p string) (string, bool) {
+	seg := strings.Split(strings.Trim(p, "/"), "/")
+	lang, ok := map[string]string{"en": "en", "ru": "ru", "kz": "kk"}[seg[0]]
+	if !ok {
+		return "", false
+	}
+	page := "home"
+	if len(seg) > 1 {
+		switch seg[1] {
+		case "films":
+			page = "projects"
+		case "gallery":
+			page = "gallery"
+		case "team":
+			page = "team"
+		case "page":
+			page = "about"
+			if len(seg) > 2 && (strings.Contains(seg[2], "contact") || strings.Contains(seg[2], "kontakt")) {
+				page = "contacts"
+			}
+		}
+	}
+	u := pageURL("", page, lang)
+	if lang == "en" { // never plain "/": browsers cached the old site's permanent "/ → /en/", which would loop
+		u += "?lang=en"
+	}
+	return u, true
+}
+
 // files serves regular files under root (never directory listings).
 // Uploads and images get a long cache; everything else revalidates.
 func (a *App) files(root, prefix string, immutable bool) http.Handler {
@@ -166,7 +202,8 @@ func (a *App) files(root, prefix string, immutable bool) http.Handler {
 			http.NotFound(w, r)
 			return
 		}
-		if immutable || strings.HasPrefix(rel, "/upload/") || strings.HasPrefix(rel, "/assets/fonts/") || strings.HasPrefix(rel, "/assets/video/") {
+		font := strings.HasPrefix(rel, "/assets/fonts/") && strings.HasSuffix(rel, ".woff2") // not fonts.css: it changes when fonts do
+		if immutable || strings.HasPrefix(rel, "/upload/") || font || strings.HasPrefix(rel, "/assets/video/") {
 			w.Header().Set("Cache-Control", "public, max-age=31536000, immutable")
 		} else {
 			w.Header().Set("Cache-Control", "no-cache")
@@ -221,7 +258,7 @@ func parseTemplates() (map[string]*template.Template, error) {
 }
 
 var roleNames = []struct{ Key, Label string }{
-	{"coord", "Постановщик трюков"}, {"perf", "Каскадёр"}, {"horse", "Хорс-мастер"},
+	{"coord", "Постановщик трюков"}, {"perf", "Каскадёр"}, {"horse", "Horse-мастер"},
 	{"rig", "Риггер"}, {"actor", "Актёр"}, {"actress", "Актриса"},
 }
 

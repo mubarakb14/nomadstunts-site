@@ -39,15 +39,20 @@ const (
 
 var errBadImage = errors.New("файл не похож на фото: загрузите JPEG, PNG или WebP")
 
-// Media stores uploads in DATA_DIR/media under random names, served at /media/.
+// Media stores uploads in MEDIA_DIR under random names, served at /media/.
 type Media struct {
-	dir   string
-	cwebp string // path to cwebp if installed (Docker image has it); used for transparent cut-outs
+	dir    string
+	cwebp  string // cwebp if installed (the Docker image has it): transparent cut-outs become WebP
+	magick string // ImageMagick, used for WebP when cwebp is missing (shared hosting)
 }
 
 func NewMedia(dir string) (*Media, error) {
 	cw, _ := exec.LookPath("cwebp")
-	return &Media{dir: dir, cwebp: cw}, os.MkdirAll(dir, 0o755)
+	mg, err := exec.LookPath("magick")
+	if err != nil {
+		mg, _ = exec.LookPath("convert")
+	}
+	return &Media{dir: dir, cwebp: cw, magick: mg}, os.MkdirAll(dir, 0o755)
 }
 
 // SaveImage normalises an uploaded photo: fixes phone rotation, flattens transparency
@@ -62,7 +67,7 @@ func (m *Media) SaveImage(r io.Reader, maxSide int) (string, error) {
 
 // SaveCutout is for team and founder photos: those are cut-outs on a transparent
 // background that sit on the card's dark gradient, so transparency is kept.
-// Opaque photos are stored as JPEG; transparent ones as WebP (via cwebp) or PNG.
+// Opaque photos are stored as JPEG; transparent ones as WebP (cwebp or ImageMagick) or PNG.
 func (m *Media) SaveCutout(r io.Reader, maxSide int) (string, error) {
 	img, err := decodeUpload(r)
 	if err != nil {
@@ -75,16 +80,17 @@ func (m *Media) SaveCutout(r io.Reader, maxSide int) (string, error) {
 	if err := png.Encode(&buf, fit(toRGBA(img), maxSide)); err != nil {
 		return "", err
 	}
-	if m.cwebp != "" {
-		if webp, err := m.toWebP(buf.Bytes()); err == nil {
-			return m.write(".webp", bytes.NewReader(webp))
-		}
+	if webp, err := m.toWebP(buf.Bytes()); err == nil {
+		return m.write(".webp", bytes.NewReader(webp))
 	}
 	return m.write(".png", &buf)
 }
 
-// toWebP converts PNG bytes to lossy WebP with full-quality alpha using the cwebp tool.
+// toWebP converts PNG bytes to lossy WebP with full-quality alpha, using cwebp or ImageMagick.
 func (m *Media) toWebP(pngData []byte) ([]byte, error) {
+	if m.cwebp == "" && m.magick == "" {
+		return nil, errors.New("no WebP encoder")
+	}
 	in, err := os.CreateTemp(m.dir, ".cw-*.png")
 	if err != nil {
 		return nil, err
@@ -99,10 +105,18 @@ func (m *Media) toWebP(pngData []byte) ([]byte, error) {
 	in.Close()
 	ctx, cancel := context.WithTimeout(context.Background(), time.Minute)
 	defer cancel()
-	if err := exec.CommandContext(ctx, m.cwebp, "-quiet", "-q", "85", "-alpha_q", "100", "-m", "5", in.Name(), "-o", out).Run(); err != nil {
+	cmd := exec.CommandContext(ctx, m.cwebp, "-quiet", "-q", "85", "-alpha_q", "100", "-m", "5", in.Name(), "-o", out)
+	if m.cwebp == "" {
+		cmd = exec.CommandContext(ctx, m.magick, in.Name(), "-quality", "85", "-define", "webp:alpha-quality=100", "-define", "webp:method=5", out)
+	}
+	if err := cmd.Run(); err != nil {
 		return nil, err
 	}
-	return os.ReadFile(out)
+	b, err := os.ReadFile(out)
+	if err == nil && !bytes.HasPrefix(b, []byte("RIFF")) { // ImageMagick without WebP support writes something else
+		err = errors.New("encoder did not produce WebP")
+	}
+	return b, err
 }
 
 // SaveImageWithThumb stores a full-size photo plus a small preview for grids.
@@ -151,6 +165,10 @@ func (m *Media) write(ext string, r io.Reader) (string, error) {
 	}
 	defer os.Remove(tmp.Name())
 	if _, err := io.Copy(tmp, r); err != nil {
+		tmp.Close()
+		return "", err
+	}
+	if err := tmp.Chmod(0o644); err != nil { // CreateTemp makes 0600; the web server must be able to read uploads
 		tmp.Close()
 		return "", err
 	}
