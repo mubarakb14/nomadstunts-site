@@ -11,6 +11,7 @@ import (
 	"image/jpeg"
 	"image/png"
 	"io"
+	"math"
 	"net/http"
 	"os"
 	"os/exec"
@@ -35,6 +36,13 @@ const (
 	sizeGallery = 1920
 	sizeThumb   = 640
 	sizeWide    = 1600
+)
+
+// Grid cards (px): the small copy just covers the card box, about twice its size on a phone;
+// CSS crops the rest. The full image opens in the person's or film's window.
+const (
+	cardPersonW, cardPersonH = 480, 640 // team grid, 3:4
+	cardPosterW, cardPosterH = 400, 600 // posters, 2:3
 )
 
 var errBadImage = errors.New("файл не похож на фото: загрузите JPEG, PNG или WebP")
@@ -73,11 +81,31 @@ func (m *Media) SaveCutout(r io.Reader, maxSide int) (string, error) {
 	if err != nil {
 		return "", err
 	}
+	return m.cutout(fit(img, maxSide))
+}
+
+// SaveCutoutWithCard stores a cut-out photo (for the person's window) plus a smaller copy for grid cards.
+func (m *Media) SaveCutoutWithCard(r io.Reader, maxSide, cardW, cardH int) (full, card string, err error) {
+	img, err := decodeUpload(r)
+	if err != nil {
+		return "", "", err
+	}
+	if full, err = m.cutout(fit(img, maxSide)); err != nil {
+		return "", "", err
+	}
+	if card, err = m.cutout(fill(img, cardW, cardH)); err != nil {
+		return "", "", err
+	}
+	return full, card, nil
+}
+
+// cutout stores an already sized photo: JPEG when opaque, else WebP (or PNG) with transparency.
+func (m *Media) cutout(img image.Image) (string, error) {
 	if opaque(img) {
-		return m.writeJPEG(fit(flatten(img), maxSide))
+		return m.writeJPEG(flatten(img))
 	}
 	var buf bytes.Buffer
-	if err := png.Encode(&buf, fit(toRGBA(img), maxSide)); err != nil {
+	if err := png.Encode(&buf, toRGBA(img)); err != nil {
 		return "", err
 	}
 	if webp, err := m.toWebP(buf.Bytes()); err == nil {
@@ -119,8 +147,17 @@ func (m *Media) toWebP(pngData []byte) ([]byte, error) {
 	return b, err
 }
 
-// SaveImageWithThumb stores a full-size photo plus a small preview for grids.
+// SaveImageWithThumb stores a full-size photo plus a small preview for grids that keep the photo's shape.
 func (m *Media) SaveImageWithThumb(r io.Reader, maxSide, thumbSide int) (full, thumb string, err error) {
+	return m.saveJPEGPair(r, maxSide, func(img image.Image) image.Image { return fit(img, thumbSide) })
+}
+
+// SaveImageWithCard stores a full-size photo plus a copy that just covers a cardW×cardH grid card.
+func (m *Media) SaveImageWithCard(r io.Reader, maxSide, cardW, cardH int) (full, card string, err error) {
+	return m.saveJPEGPair(r, maxSide, func(img image.Image) image.Image { return fill(img, cardW, cardH) })
+}
+
+func (m *Media) saveJPEGPair(r io.Reader, maxSide int, small func(image.Image) image.Image) (full, smallName string, err error) {
 	img, err := decodeUpload(r)
 	if err != nil {
 		return "", "", err
@@ -129,10 +166,10 @@ func (m *Media) SaveImageWithThumb(r io.Reader, maxSide, thumbSide int) (full, t
 	if full, err = m.writeJPEG(fit(img, maxSide)); err != nil {
 		return "", "", err
 	}
-	if thumb, err = m.writeJPEG(fit(img, thumbSide)); err != nil {
+	if smallName, err = m.writeJPEG(small(img)); err != nil {
 		return "", "", err
 	}
-	return full, thumb, nil
+	return full, smallName, nil
 }
 
 // SaveVideo stores an MP4/WebM upload as-is.
@@ -235,6 +272,18 @@ func fit(img image.Image, max int) image.Image {
 		w, h = w*max/h, max
 	}
 	dst := image.NewRGBA(image.Rect(0, 0, max1(w), max1(h)))
+	draw.CatmullRom.Scale(dst, dst.Bounds(), img, b, draw.Src, nil)
+	return dst
+}
+
+// fill shrinks img so it still covers a w×h box (a card that crops with object-fit: cover).
+func fill(img image.Image, w, h int) image.Image {
+	b := img.Bounds()
+	s := math.Max(float64(w)/float64(b.Dx()), float64(h)/float64(b.Dy()))
+	if s >= 1 {
+		return img
+	}
+	dst := image.NewRGBA(image.Rect(0, 0, max1(int(math.Ceil(float64(b.Dx())*s))), max1(int(math.Ceil(float64(b.Dy())*s)))))
 	draw.CatmullRom.Scale(dst, dst.Bounds(), img, b, draw.Src, nil)
 	return dst
 }

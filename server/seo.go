@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"cmp"
 	"embed"
 	"encoding/json"
 	"fmt"
@@ -343,8 +344,8 @@ func (a *App) jsonLD(p *seoPage) map[string]any {
 		var items []any
 		for i, m := range c.Team {
 			person := map[string]any{"@type": "Person", "name": m.Name.In(lang), "jobTitle": p.Roles(m.Roles), "memberOf": map[string]any{"@id": base + "/#org"}}
-			if m.Img != "" {
-				person["image"] = absURL(base, m.Img)
+			if img := cmp.Or(m.Photo, m.Img); img != "" { // full photo; Img is the small grid card
+				person["image"] = absURL(base, img)
 			}
 			items = append(items, map[string]any{"@type": "ListItem", "position": i + 1, "item": person})
 		}
@@ -358,8 +359,8 @@ func (a *App) jsonLD(p *seoPage) map[string]any {
 				typ = "TVSeries"
 			}
 			work := map[string]any{"@type": typ, "name": f.TitleIn(lang), "dateCreated": strconv.Itoa(f.Year), "contributor": map[string]any{"@id": base + "/#org"}}
-			if f.Poster != "" {
-				work["image"] = absURL(base, f.Poster)
+			if img := cmp.Or(f.Img, f.Poster); img != "" { // full poster; Poster is the small grid card
+				work["image"] = absURL(base, img)
 			}
 			if info.Director != "" {
 				work["director"] = map[string]any{"@type": "Person", "name": info.Director}

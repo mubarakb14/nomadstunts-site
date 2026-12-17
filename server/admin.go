@@ -233,13 +233,17 @@ func (a *App) personSave(w http.ResponseWriter, r *http.Request) {
 		fail("Отметьте хотя бы одну роль.")
 		return
 	}
-	photo, err := upload(r, "photo", func(f io.Reader) (string, error) { return a.media.SaveCutout(f, sizePerson) })
+	var card string // small copy for the team grid; the full photo opens in the person's window
+	photo, err := upload(r, "photo", func(f io.Reader) (full string, err error) {
+		full, card, err = a.media.SaveCutoutWithCard(f, sizePerson, cardPersonW, cardPersonH)
+		return full, err
+	})
 	if err != nil {
 		fail(err.Error())
 		return
 	}
 	if photo != "" {
-		in.Img, in.Photo = photo, photo
+		in.Img, in.Photo = card, photo
 	}
 	if in.Img == "" {
 		fail("Добавьте фото.")
@@ -340,13 +344,17 @@ func (a *App) filmSave(w http.ResponseWriter, r *http.Request) {
 		fail("Позиция на главной — число от 1 до 999, или оставьте пустым.")
 		return
 	}
-	poster, err := upload(r, "poster", func(f io.Reader) (string, error) { return a.media.SaveImage(f, sizePoster) })
+	var card string // Poster is the small copy for grids; Img the full poster for the film's window
+	poster, err := upload(r, "poster", func(f io.Reader) (full string, err error) {
+		full, card, err = a.media.SaveImageWithCard(f, sizePoster, cardPosterW, cardPosterH)
+		return full, err
+	})
 	if err != nil {
 		fail(err.Error())
 		return
 	}
 	if poster != "" {
-		in.Poster, in.Img = poster, poster
+		in.Poster, in.Img = card, poster
 	}
 	if in.Poster == "" {
 		fail("Добавьте постер.")

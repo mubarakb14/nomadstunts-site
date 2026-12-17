@@ -335,7 +335,7 @@ window.NS_I18N = {
  },
  "services": [
   {
-   "img": "big/70704_512807_01.webp",
+   "img": "card/70704_512807_01.webp",
    "en": [
     "Stunt coordinators",
     "Creative and responsible stunt coordinators who stage both historical and contemporary action scenes."
@@ -350,7 +350,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "34364_20156_14.webp",
+   "img": "card/34364_20156_14.webp",
    "en": [
     "Equestrian stunts",
     "Our horse masters and 43 well-schooled, trained stunt horses work on feature films as well as live shows and commercials. Realism matters to us as much as the health and safety of our horses."
@@ -365,7 +365,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "82219_212255_14.webp",
+   "img": "card/82219_212255_14.webp",
    "en": [
     "Stunt rigging",
     "The Nomad Stunts rigging team delivers high-quality, safe wire and suspension scenes for any project. It has extensive experience on international film productions, shows and commercials, and a range of advanced equipment."
@@ -380,7 +380,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "36331_896275_14.webp",
+   "img": "card/36331_896275_14.webp",
    "en": [
     "Fight choreography",
     "Extensive experience on major historical productions worldwide — not only horse stunts but also scenes that call for all kinds of stunts on foot."
@@ -395,7 +395,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "svc-fire-car-hit.webp",
+   "img": "card/svc-fire-car-hit.webp",
    "en": [
     "High falls & fireburns",
     "High falls, all kinds of fire burns, underwater work, vehicle stunts and pyrotechnics are an essential part of what we do."
@@ -409,13 +409,13 @@ window.NS_I18N = {
     "Биіктен құлау, жанудың түрлі түрлері, су астындағы жұмыс, техникамен және пиротехникамен жұмыс — біздің жұмысымыздың ажырамас бөлігі."
    ],
    "imgs": [
-    "svc-fire-car-hit.webp",
-    "svc-fire-burn-car.webp",
-    "svc-fire-shield.webp"
+    "card/svc-fire-car-hit.webp",
+    "card/svc-fire-burn-car.webp",
+    "card/svc-fire-shield.webp"
    ]
   },
   {
-   "img": "svc-stunt-team.webp",
+   "img": "card/svc-stunt-team.webp",
    "en": [
     "Stunt performers",
     "The Nomad Stunts team includes many professional athletes skilled in wrestling, Muay Thai, taekwondo, MMA, boxing, acrobatics and more."
