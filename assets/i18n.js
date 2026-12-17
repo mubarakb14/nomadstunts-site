@@ -328,9 +328,9 @@ window.NS_I18N = {
    "en": "International team"
   },
   "intl_p": {
-   "kk": "Nomad Stunts — әр елдің каскадерлерінен құралған халықаралық команда. Команданың негізі — Қазақстан, кеңсеміз де осында орналасқан. Сондай-ақ құрамымызда Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген каскадерлер бар: біз кез келген жобаның міндетіне сай халықаралық құрам жинаймыз.",
-   "ru": "Международная команда Nomad Stunts состоит из каскадёров разных стран. Основа команды — Казахстан, здесь же находится наш офис. Также в Nomad Stunts есть каскадёры из Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции: мы собираем международный состав под любую задачу проекта.",
-   "en": "Nomad Stunts is an international team of stunt performers from different countries. Its core is in Kazakhstan, where our office is based, and the team also includes performers from Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France. We put together an international crew for whatever a project needs."
+   "kk": "Nomad Stunts — әр елдің каскадерлерінен құралған халықаралық команда. Команданың негізі — Қазақстан, кеңсеміз де осында орналасқан. Сондай-ақ құрамымызда Қырғызстан, Австралия, Канада, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген каскадерлер бар: біз кез келген жобаның міндетіне сай халықаралық құрам жинаймыз.",
+   "ru": "Международная команда Nomad Stunts состоит из каскадёров разных стран. Основа команды — Казахстан, здесь же находится наш офис. Также в Nomad Stunts есть каскадёры из Кыргызстана, Австралии, Канады, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции: мы собираем международный состав под любую задачу проекта.",
+   "en": "Nomad Stunts is an international team of stunt performers from different countries. Its core is in Kazakhstan, where our office is based, and the team also includes performers from Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France. We put together an international crew for whatever a project needs."
   }
  },
  "services": [
@@ -415,7 +415,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "card/svc-stunt-team.webp",
+   "img": "card/svc-octagon.webp",
    "en": [
     "Stunt performers",
     "The Nomad Stunts team includes many professional athletes skilled in wrestling, Muay Thai, taekwondo, MMA, boxing, acrobatics and more."
@@ -516,7 +516,7 @@ window.NS_I18N = {
    ],
    [
     "Today",
-    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a special training base near the town of Issyk in Almaty Region."
+    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a special training base near the town of Issyk in Almaty Region."
    ]
   ],
   "ru": [
@@ -554,7 +554,7 @@ window.NS_I18N = {
    ],
    [
     "Сегодня",
-    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 73 каскадёра из Казахстана, Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции, 43 обученные трюковые лошади и специальная тренировочная база недалеко от города Есик в Алматинской области."
+    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 73 каскадёра из Казахстана, Кыргызстана, Австралии, Канады, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции, 43 обученные трюковые лошади и специальная тренировочная база недалеко от города Есик в Алматинской области."
    ]
   ],
   "kk": [
@@ -592,7 +592,7 @@ window.NS_I18N = {
    ],
    [
     "Бүгін",
-    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген 73 каскадер, 43 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы жаттығу базасы."
+    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Австралия, Канада, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген 73 каскадер, 43 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы жаттығу базасы."
    ]
   ]
  },
