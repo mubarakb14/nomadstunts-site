@@ -162,11 +162,16 @@ func TestAdminFlow(t *testing.T) {
 	if p.Name.Ru != [2]string{"Тест", "Тестов"} || p.Name.En != p.Name.Ru || !strings.HasPrefix(p.Img, "/media/") {
 		t.Fatalf("created person = %+v", p)
 	}
-	res, _ = cl.Get(srv.URL + p.Img)
-	if ct := res.Header.Get("Content-Type"); res.StatusCode != 200 || (ct != "image/webp" && ct != "image/png") {
-		t.Fatalf("uploaded cut-out photo: %d %s (want transparent WebP/PNG)", res.StatusCode, ct)
+	if !strings.HasPrefix(p.Photo, "/media/") || p.Photo == p.Img {
+		t.Fatalf("want a grid card (img) and a separate full photo, got img=%q photo=%q", p.Img, p.Photo)
 	}
-	res.Body.Close()
+	for _, u := range []string{p.Img, p.Photo} {
+		res, _ = cl.Get(srv.URL + u)
+		if ct := res.Header.Get("Content-Type"); res.StatusCode != 200 || (ct != "image/webp" && ct != "image/png") {
+			t.Fatalf("uploaded cut-out photo %s: %d %s (want transparent WebP/PNG)", u, res.StatusCode, ct)
+		}
+		res.Body.Close()
+	}
 	res, _ = cl.Get(srv.URL + "/assets/data.js")
 	js, _ := io.ReadAll(res.Body)
 	res.Body.Close()

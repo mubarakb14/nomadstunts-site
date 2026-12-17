@@ -1,6 +1,7 @@
 package main
 
 import (
+	"image"
 	"net/http"
 	"net/http/httptest"
 	"os"
@@ -144,6 +145,22 @@ func TestPagesHaveOneHeader(t *testing.T) {
 		}
 		if i, j := strings.Index(body, `class="ssr"`), strings.Index(body, "<header"); i >= 0 && j > i && j < i+strings.Index(body[i:], "</main>") {
 			t.Errorf("%s: <header> is inside the crawler copy", p)
+		}
+	}
+}
+
+// Grid cards are cropped with object-fit: cover, so the small copy must cover the whole box,
+// also for landscape photos (a width-only resize left them blurry in a 3:4 card).
+func TestCardCopiesCoverTheBox(t *testing.T) {
+	for _, c := range []struct{ w, h, wantW, wantH int }{
+		{1280, 853, 961, 640}, // landscape team photo: height decides
+		{1000, 1250, 512, 640},
+		{2000, 3000, 480, 720}, // tall: width decides
+		{300, 400, 300, 400},   // small photos are never enlarged
+	} {
+		got := fill(image.NewRGBA(image.Rect(0, 0, c.w, c.h)), cardPersonW, cardPersonH).Bounds()
+		if got.Dx() != c.wantW || got.Dy() != c.wantH {
+			t.Errorf("fill %dx%d = %dx%d, want %dx%d", c.w, c.h, got.Dx(), got.Dy(), c.wantW, c.wantH)
 		}
 	}
 }
