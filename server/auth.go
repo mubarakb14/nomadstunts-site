@@ -7,8 +7,12 @@ import (
 	"crypto/subtle"
 	"encoding/base64"
 	"encoding/hex"
+	"encoding/json"
+	"log"
 	"net"
 	"net/http"
+	"os"
+	"path/filepath"
 	"strconv"
 	"strings"
 	"sync"
@@ -28,8 +32,9 @@ type Auth struct {
 	secret     []byte
 	trustProxy bool
 
-	mu    sync.Mutex
-	fails map[string][]time.Time
+	mu        sync.Mutex
+	fails     map[string][]time.Time
+	failsPath string // CGI mode: failed logins live in this file, since each request is a new process
 }
 
 type session struct{ nonce string }
@@ -46,29 +51,57 @@ func (a *Auth) check(user, pass string) bool {
 }
 
 // allowLogin reports whether this client is under the failed-login limit.
+// Entries older than the window are dropped for every IP, so the log stays small.
 func (a *Auth) allowLogin(r *http.Request) bool {
-	a.mu.Lock()
-	defer a.mu.Unlock()
 	ip := a.clientIP(r)
-	recent := a.fails[ip][:0]
-	for _, t := range a.fails[ip] {
-		if time.Since(t) < loginWindow {
-			recent = append(recent, t)
+	allowed := true
+	a.withFails(func(fails map[string][]time.Time) {
+		for k, times := range fails {
+			recent := times[:0]
+			for _, t := range times {
+				if time.Since(t) < loginWindow {
+					recent = append(recent, t)
+				}
+			}
+			if len(recent) == 0 {
+				delete(fails, k)
+			} else {
+				fails[k] = recent
+			}
 		}
-	}
-	if len(recent) == 0 {
-		delete(a.fails, ip)
-	} else {
-		a.fails[ip] = recent
-	}
-	return len(recent) < loginMaxFails
+		allowed = len(fails[ip]) < loginMaxFails
+	})
+	return allowed
 }
 
 func (a *Auth) recordFail(r *http.Request) {
+	ip := a.clientIP(r)
+	a.withFails(func(fails map[string][]time.Time) { fails[ip] = append(fails[ip], time.Now()) })
+}
+
+// withFails gives fn the failed-login log: in memory for the long-running server, or loaded
+// from failsPath and saved back under the data-dir lock in CGI mode.
+func (a *Auth) withFails(fn func(map[string][]time.Time)) {
 	a.mu.Lock()
 	defer a.mu.Unlock()
-	ip := a.clientIP(r)
-	a.fails[ip] = append(a.fails[ip], time.Now())
+	if a.failsPath == "" {
+		fn(a.fails)
+		return
+	}
+	if unlock, err := lockFile(filepath.Join(filepath.Dir(a.failsPath), ".lock")); err != nil {
+		log.Printf("login log lock: %v", err)
+	} else {
+		defer unlock()
+	}
+	fails := map[string][]time.Time{}
+	if b, err := os.ReadFile(a.failsPath); err == nil {
+		json.Unmarshal(b, &fails)
+	}
+	fn(fails)
+	b, _ := json.Marshal(fails)
+	if err := writeFileAtomic(a.failsPath, b); err != nil {
+		log.Printf("login log: %v", err)
+	}
 }
 
 func (a *Auth) clientIP(r *http.Request) string {

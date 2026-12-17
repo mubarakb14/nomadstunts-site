@@ -34,12 +34,12 @@ window.NS_I18N = {
   },
   "tagline": {
    "kk": "Халықаралық кәсіби каскадерлер тобы",
-   "ru": "Международная группа профессиональных каскадеров",
+   "ru": "Международная группа профессиональных каскадёров",
    "en": "International Action Company"
   },
   "hero_p": {
    "kk": "Халықаралық кәсіби каскадерлер тобы. 2000 жылдан бері",
-   "ru": "Международная группа профессиональных каскадеров. С 2000 года",
+   "ru": "Международная группа профессиональных каскадёров. С 2000 года",
    "en": "International Action Company. Est. 2000"
   },
   "watch": {
@@ -53,8 +53,8 @@ window.NS_I18N = {
    "en": "Action specialists"
   },
   "intro_p": {
-   "kk": "Nomad Stunts — <strong>халықаралық кәсіби каскадерлер тобы</strong>. Оны 2000 жылы Taurus World Stunt Awards лауреаты, трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері <strong>Жайдарбек Кунгужинов</strong> құрды. Командада әлемнің түкпір-түкпірінен келген трюк қоюшылар, каскадерлер, хорс-мастерлер, риггерлер мен шайқас сахналарын қоюшылар бар.",
-   "ru": "Nomad Stunts — <strong>международная группа профессиональных каскадеров</strong>, которую в 2000 году организовал лауреат Taurus World Stunt Awards, постановщик трюков, каскадёр и заслуженный деятель Республики Казахстан <strong>Жайдарбек Кунгужинов</strong>. В команде — постановщики трюков, каскадёры, хорс-мастеры, риггеры и постановщики боёв со всего мира.",
+   "kk": "Nomad Stunts — <strong>халықаралық кәсіби каскадерлер тобы</strong>. Оны 2000 жылы Taurus World Stunt Awards лауреаты, трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері <strong>Жайдарбек Кунгужинов</strong> құрды. Командада әлемнің түкпір-түкпірінен келген трюк қоюшылар, каскадерлер, horse-мастерлер, риггерлер мен fight-мастерлер бар.",
+   "ru": "Nomad Stunts — <strong>международная группа профессиональных каскадёров</strong>, которую в 2000 году основал лауреат Taurus World Stunt Awards, постановщик трюков, каскадёр и заслуженный деятель Республики Казахстан <strong>Жайдарбек Кунгужинов</strong>. В команде — постановщики трюков, каскадёры, horse-мастера, риггеры и fight-мастера со всего мира.",
    "en": "Nomad Stunts is an <strong>international action company</strong> established in 2000 by the Taurus World Stunt Awards winner, stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan, <strong>Zhaidarbek Kunguzhinov</strong>. Our team unites stunt coordinators, stunt performers, horse masters, riggers and fight choreographers from around the world."
   },
   "st1": {
@@ -64,12 +64,12 @@ window.NS_I18N = {
   },
   "st2": {
    "kk": "Каскадер",
-   "ru": "Каскадёров",
+   "ru": "Каскадёра",
    "en": "Stunt performers"
   },
   "st3": {
    "kk": "Үйретілген трюк жылқысы",
-   "ru": "Обученных трюковых лошадей",
+   "ru": "Обученные трюковые лошади",
    "en": "Trained stunt horses"
   },
   "st4": {
@@ -103,9 +103,9 @@ window.NS_I18N = {
    "en": "Founder"
   },
   "f_p": {
-   "kk": "Трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері. 2020 жылы «Томирис» фильміндегі экшн үшін каскадерлердің «Оскары» — Taurus World Stunt Awards сыйлығын алған алғашқы қазақстандық атанды.",
-   "ru": "Постановщик трюков, каскадёр, заслуженный деятель Республики Казахстан. В 2020 году стал первым казахстанцем, получившим Taurus World Stunt Awards — «Оскар» каскадёров — за экшен в фильме «Томирис».",
-   "en": "Stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win the Taurus World Stunt Awards — the stunt performers’ Oscars — for the action in “Tomiris”."
+   "kk": "Трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері. 2020 жылы «Томирис» фильміндегі үздік трюк қойылымы үшін Taurus World Stunt Awards сыйлығын алған алғашқы қазақстандық атанды. Hitz International халықаралық каскадерлер командасының мүшесі.",
+   "ru": "Постановщик трюков, каскадёр, заслуженный деятель Республики Казахстан. В 2020 году стал первым казахстанцем, получившим премию Taurus World Stunt Awards за лучшую постановку трюков в фильме «Томирис». Член международной каскадёрской команды Hitz International.",
+   "en": "Stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win the Taurus World Stunt Awards for the best stunt coordination in “Tomiris”. Member of the Hitz International stunt team."
   },
   "aw2": {
    "kk": "Taurus номинанты 2017 · «Викинг»",
@@ -116,6 +116,11 @@ window.NS_I18N = {
    "kk": "«Құрмет» ордені",
    "ru": "Орден «Құрмет»",
    "en": "Kurmet Order"
+  },
+  "aw4": {
+   "kk": "«Парасат» ордені",
+   "ru": "Орден «Парасат»",
+   "en": "Parasat Order"
   },
   "team_t": {
    "kk": "Біздің команда",
@@ -160,7 +165,7 @@ window.NS_I18N = {
   "all_team": {
    "kk": "Бүкіл команда",
    "ru": "Вся команда",
-   "en": "All team"
+   "en": "Whole team"
   },
   "n_proj": {
    "kk": "Жобалар: {n}",
@@ -185,7 +190,7 @@ window.NS_I18N = {
   "honours": {
    "kk": "Марапаттар мен жетістіктер",
    "ru": "Награды и достижения",
-   "en": "Honours and affiliations"
+   "en": "Honors and affiliations"
   },
   "year": {
    "kk": "Жыл",
@@ -223,8 +228,8 @@ window.NS_I18N = {
    "en": "Stunt coordinator"
   },
   "r_horse": {
-   "kk": "Хорс-мастер",
-   "ru": "Хорс-мастер",
+   "kk": "Horse-мастер",
+   "ru": "Horse-мастер",
    "en": "Horse master"
   },
   "r_rig": {
@@ -278,7 +283,7 @@ window.NS_I18N = {
    "en": "Follow us"
   },
   "c_lead": {
-   "kk": "Ынтымақтастық, түсірілім және кастинг сұрақтары бойынша бізге хабарласыңыз — біз әлемнің кез келген нүктесіндегі жобаларға шығамыз.",
+   "kk": "Ынтымақтастық, түсірілім және кастинг сұрақтары бойынша бізге хабарласыңыз — біз әлемнің кез келген нүктесіндегі жобаларда жұмыс істейміз.",
    "ru": "По вопросам сотрудничества, съёмок и кастинга свяжитесь с нами — мы работаем на проектах по всему миру.",
    "en": "For collaborations, productions and casting, contact us — we work on projects all over the world."
   },
@@ -293,9 +298,9 @@ window.NS_I18N = {
    "en": "Contact us"
   },
   "ft_p": {
-   "kk": "Nomad Stunts-пен ынтымақтастық бойынша барлық сұрақтар:",
+   "kk": "Nomad Stunts-пен ынтымақтастық жөніндегі барлық сұрақтар бойынша қоңырау шалыңыз немесе жазыңыз:",
    "ru": "По всем вопросам сотрудничества с Nomad Stunts звоните или пишите:",
-   "en": "For all inquiries regarding Nomad Stunts please call or write:"
+   "en": "For all inquiries regarding Nomad Stunts, please call or write:"
   },
   "send": {
    "kk": "Хат жазу",
@@ -316,6 +321,16 @@ window.NS_I18N = {
    "kk": "Жиі қойылатын сұрақтар",
    "ru": "Частые вопросы",
    "en": "Frequently asked questions"
+  },
+  "intl_t": {
+   "kk": "Халықаралық команда",
+   "ru": "Международная команда",
+   "en": "International team"
+  },
+  "intl_p": {
+   "kk": "Nomad Stunts — әр елдің каскадерлерінен құралған халықаралық команда. Команданың негізі — Қазақстан, кеңсеміз де осында орналасқан. Сондай-ақ құрамымызда Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген каскадерлер бар: біз кез келген жобаның міндетіне сай халықаралық құрам жинаймыз.",
+   "ru": "Международная команда Nomad Stunts состоит из каскадёров разных стран. Основа команды — Казахстан, здесь же находится наш офис. Также в Nomad Stunts есть каскадёры из Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции: мы собираем международный состав под любую задачу проекта.",
+   "en": "Nomad Stunts is an international team of stunt performers from different countries. Its core is in Kazakhstan, where our office is based, and the team also includes performers from Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France. We put together an international crew for whatever a project needs."
   }
  },
  "services": [
@@ -323,90 +338,95 @@ window.NS_I18N = {
    "img": "big/70704_512807_01.webp",
    "en": [
     "Stunt coordinators",
-    "Creative, safety-minded leaders who design large-scale action — from cavalry battles to precise close-quarter fights — and deliver it for international productions."
+    "Creative and responsible stunt coordinators who stage both historical and contemporary action scenes."
    ],
    "ru": [
     "Постановщики трюков",
-    "Креативные и ответственные лидеры, которые ставят масштабный экшен — от кавалерийских сражений до точных ближних боёв — для международных проектов."
+    "Креативные и ответственные постановщики трюков ставят как исторические, так и современные экшн-сцены."
    ],
    "kk": [
     "Трюк қоюшылар",
-    "Халықаралық жобалар үшін ауқымды экшнді — атты әскер шайқастарынан нақты жекпе-жек сахналарына дейін — шығармашылықпен әрі қауіпсіздікті ескеріп қоятын көшбасшылар."
+    "Шығармашыл әрі жауапты трюк қоюшылар тарихи да, заманауи да экшн-сахналарды қояды."
    ]
   },
   {
    "img": "34364_20156_14.webp",
    "en": [
     "Equestrian stunts",
-    "Our horse masters and 40 trained stunt horses deliver gallops, falls, horse acrobatics and battle sequences with stunning realism and full care for the animals."
+    "Our horse masters and 43 well-schooled, trained stunt horses work on feature films as well as live shows and commercials. Realism matters to us as much as the health and safety of our horses."
    ],
    "ru": [
     "Конные трюки",
-    "Наши хорс-мастеры и 40 обученных трюковых лошадей — галоп, падения, джигитовка и батальные сцены с максимальной достоверностью и заботой о животных."
+    "Наши horse-мастера и хорошо выезженные, обученные трюковые лошади в количестве 43 голов работают как на съёмках фильмов, так и на шоу и в рекламных проектах. Достоверность для нас так же важна, как здоровье и безопасность наших лошадей."
    ],
    "kk": [
     "Атпен орындалатын трюктер",
-    "Хорс-мастерлеріміз бен 40 үйретілген трюк жылқысы — шабыс, аттан құлау, жігіттік және шайқас сахналары барынша шынайы әрі жануарларға қамқорлықпен."
+    "Біздің horse-мастерлеріміз бен жақсы үйретілген 43 трюк жылқысы кино түсірілімдерінде де, түрлі шоулар мен жарнамалық жобаларда да жұмыс істейді. Біз үшін шынайылық жылқыларымыздың денсаулығы мен қауіпсіздігі сияқты маңызды."
    ]
   },
   {
    "img": "82219_212255_14.webp",
    "en": [
     "Stunt rigging",
-    "Riggers who engineer wire work, ratchets and descenders, making the impossible look effortless while keeping every performer secure."
+    "The Nomad Stunts rigging team delivers high-quality, safe wire and suspension scenes for any project. It has extensive experience on international film productions, shows and commercials, and a range of advanced equipment."
    ],
    "ru": [
     "Риггинг",
-    "Риггеры, которые проектируют тросовые системы, рэтчеты и спуски — невозможное выглядит легко, а каждый каскадёр в безопасности."
+    "Группа риггеров в команде Nomad Stunts обеспечит любому проекту качественные и безопасные сцены с подвесными системами. У группы большой опыт работы на иностранных кинопроектах, шоу и в рекламе, а также различное передовое оборудование."
    ],
    "kk": [
     "Риггинг",
-    "Арқан жүйелерін, рэтчеттер мен түсу құрылғыларын жобалайтын риггерлер — мүмкін емес нәрсе оңай көрінеді, ал әр каскадер қауіпсіз."
+    "Nomad Stunts командасындағы риггерлер тобы кез келген жобаға аспалы жүйелермен сапалы әрі қауіпсіз сахналарды қамтамасыз етеді. Топтың шетелдік кинотүсірілімдерде, шоулар мен жарнамада үлкен тәжірибесі және түрлі заманауи жабдығы бар."
    ]
   },
   {
    "img": "36331_896275_14.webp",
    "en": [
     "Fight choreography",
-    "Battle scenes with swords, spears, bows and bare hands — choreography that turns combat into visual storytelling."
+    "Extensive experience on major historical productions worldwide — not only horse stunts but also scenes that call for all kinds of stunts on foot."
    ],
    "ru": [
     "Постановка боёв",
-    "Батальные сцены с мечами, копьями, луками и без оружия — хореография, которая превращает бой в историю на экране."
+    "Большой опыт в исторических мировых проектах: не только трюки на лошадях, но и сцены, где нужны различные трюки без лошадей."
    ],
    "kk": [
     "Шайқас сахналарын қою",
-    "Қылыш, найза, садақпен және қарусыз шайқас сахналары — ұрысты экрандағы әңгімеге айналдыратын хореография."
+    "Әлемдік тарихи жобаларда үлкен тәжірибе: тек атпен орындалатын трюктер ғана емес, жылқысыз түрлі трюктер қажет сахналар да."
    ]
   },
   {
-   "img": "68101_862130_14.webp",
+   "img": "svc-fire-car-hit.webp",
    "en": [
     "High falls & fireburns",
-    "High falls, including the fall of a burning man, full-body fireburns and pyrotechnics — executed under strict safety protocols."
+    "High falls, all kinds of fire burns, underwater work, vehicle stunts and pyrotechnics are an essential part of what we do."
    ],
    "ru": [
     "Падения и огонь",
-    "Падения с высоты, включая падение горящего человека, полные огненные трюки и пиротехника — по строгим протоколам безопасности."
+    "Высотные падения, разные виды горения, работа под водой, с техникой и пиротехникой — неотъемлемая часть нашей работы."
    ],
    "kk": [
     "Құлау және от",
-    "Биіктен құлау, соның ішінде жанып жатқан адамның құлауы, толық жану трюктері және пиротехника — қатаң қауіпсіздік хаттамаларымен."
+    "Биіктен құлау, жанудың түрлі түрлері, су астындағы жұмыс, техникамен және пиротехникамен жұмыс — біздің жұмысымыздың ажырамас бөлігі."
+   ],
+   "imgs": [
+    "svc-fire-car-hit.webp",
+    "svc-fire-burn-car.webp",
+    "svc-fire-shield.webp"
    ]
   },
   {
-   "img": "big/97241_93672_00.webp",
+   "img": "svc-stunt-team.webp",
    "en": [
     "Stunt performers",
-    "Acrobatics, martial arts, archery, fencing and scenic movement — performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Turkey and beyond."
+    "The Nomad Stunts team includes many professional athletes skilled in wrestling, Muay Thai, taekwondo, MMA, boxing, acrobatics and more."
    ],
    "ru": [
     "Каскадёры",
-    "Акробатика, единоборства, стрельба из лука, фехтование и сценическое движение — каскадёры из Казахстана, Кыргызстана, Австралии, Канады, Турции и других стран."
+    "В команде Nomad Stunts много профессиональных спортсменов. Их навыки: борьба, тайский бокс, тхэквондо, ММА, бокс, акробатика и многое другое."
    ],
    "kk": [
     "Каскадерлер",
-    "Акробатика, жекпе-жек, садақ ату, семсерлесу және сахналық қозғалыс — Қазақстан, Қырғызстан, Австралия, Канада, Түркия және басқа елдерден келген каскадерлер."
+    "Nomad Stunts командасында көптеген кәсіби спортшылар бар. Олардың дағдылары: күрес, тай боксы, таэквондо, ММА, бокс, акробатика және т.б."
    ]
   }
  ],
@@ -443,7 +463,7 @@ window.NS_I18N = {
   ],
   [
    "66369_390104_17.webp",
-   "Scenic movement",
+   "Stage movement",
    "Сценическое движение",
    "Сахналық қозғалыс"
   ],
@@ -455,7 +475,7 @@ window.NS_I18N = {
   ],
   [
    "2239_714086_17.webp",
-   "High falls (including fall of a burning man)",
+   "High falls (including the fall of a burning man)",
    "Падения с высоты (в том числе горящего человека)",
    "Биіктен құлау (соның ішінде жанып жатқан адамның)"
   ]
@@ -472,11 +492,11 @@ window.NS_I18N = {
    ],
    [
     "2007",
-    "“Mongol”, directed by Sergei Bodrov, was released, with Zhaidarbek Kunguzhinov as stunt coordinator, stunt performer and stunt double of the leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide acknowledgement."
+    "“Mongol”, directed by Sergei Bodrov, was released, with Zhaidarbek Kunguzhinov as stunt coordinator, stunt performer and stunt double of the leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide recognition."
    ],
    [
     "2009",
-    "Since 2009 Nomad Stunts have been regular participants in large-scale national and Hollywood productions: Mulan, Tomiris, The Way Back, The Expendables 2, 47 Ronin, Conan the Barbarian, and the popular TV series Warrior, Marco Polo and Resurrection: Ertuğrul. The full filmography is <a href=\"projects\">here</a>."
+    "Since 2009 Nomad Stunts has been a regular participant in large-scale national and Hollywood productions: Mulan, Tomiris, The Way Back, The Expendables 2, 47 Ronin, Conan the Barbarian, and the popular TV series Warrior, Marco Polo and Resurrection: Ertuğrul. The full filmography is <a href=\"projects\">here</a>."
    ],
    [
     "2015",
@@ -496,13 +516,13 @@ window.NS_I18N = {
    ],
    [
     "Today",
-    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 86 stunt performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Turkey, Azerbaijan, Russia and Ukraine, 40 trained stunt horses and a special training base near the town of Issyk in Almaty Region."
+    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a special training base near the town of Issyk in Almaty Region."
    ]
   ],
   "ru": [
    [
     "2000",
-    "Nomad Stunts — международная группа профессиональных каскадеров, которую в 2000 году организовал постановщик трюков, заслуженный деятель Республики Казахстан Жайдарбек Кунгужинов."
+    "Nomad Stunts — международная группа профессиональных каскадёров, которую в 2000 году основал постановщик трюков, заслуженный деятель Республики Казахстан Жайдарбек Кунгужинов."
    ],
    [
     "2003",
@@ -518,7 +538,7 @@ window.NS_I18N = {
    ],
    [
     "2015",
-    "Жайдарбек Кунгужинов принят в Международную группу постановщиков трюков <a href=\"https://www.hitzinternational.com/\" target=\"_blank\" rel=\"noopener\">Hitz International</a>. Благодаря этому каскадёры Nomad Stunts вошли в состав одной из лучших мировых каскадёрских команд."
+    "Жайдарбек Кунгужинов принят в международную группу постановщиков трюков <a href=\"https://www.hitzinternational.com/\" target=\"_blank\" rel=\"noopener\">Hitz International</a>. Благодаря этому каскадёры Nomad Stunts вошли в состав одной из лучших мировых каскадёрских команд."
    ],
    [
     "2017",
@@ -530,11 +550,11 @@ window.NS_I18N = {
    ],
    [
     "2020",
-    "Жайдарбек Кунгужинов сотворил историю, став первым казахстанцем, получившим премию «Таурус» Мировой академии каскадёров (США). Эту престижнейшую награду называют каскадёрским «Оскаром». Премия вручена за постановку трюков в фильме «Томирис»."
+    "Жайдарбек Кунгужинов вошёл в историю, став первым казахстанцем, получившим премию «Таурус» Мировой академии каскадёров (США). Эту престижнейшую награду называют каскадёрским «Оскаром». Премия вручена за постановку трюков в фильме «Томирис»."
    ],
    [
     "Сегодня",
-    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 86 каскадёров из Казахстана, Кыргызстана, Австралии, Канады, Турции, Азербайджана, России и Украины, 40 обученных трюковых лошадей и специальная тренировочная база недалеко от города Есик в Алматинской области."
+    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 73 каскадёра из Казахстана, Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции, 43 обученные трюковые лошади и специальная тренировочная база недалеко от города Есик в Алматинской области."
    ]
   ],
   "kk": [
@@ -544,11 +564,11 @@ window.NS_I18N = {
    ],
    [
     "2003",
-    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсірілініне қатысты. Жайдарбек Кунгужиновке трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос пен Джейсон Скотт Лидің дублері болу ұсынылды."
+    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсіріліміне қатысты. Жайдарбек Кунгужиновке трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос пен Джейсон Скотт Лидің дублері болу ұсынылды."
    ],
    [
     "2007",
-    "Сергей Бодров-үлкеннің «Моңғол» фильмі экранға шықты: онда Жайдарбек Кунгужинов трюк қоюшы, каскадер және басты кейіпкерлердің дублері болды. Әсерлі экшн-сахналар кино индустриясы мамандарының жоғары бағасын алып, осы кезеңнен бастап қазақстандық каскадерлер бүкіл әлемге танылды."
+    "Сергей Бодров-үлкеннің «Моңғол» фильмі экранға шықты: онда Жайдарбек Кунгужинов трюк қоюшы, каскадер және басты кейіпкерлердің дублері болды. Әсерлі экшн-сахналар киноиндустрия мамандарының жоғары бағасын алып, осы кезеңнен бастап қазақстандық каскадерлер бүкіл әлемге танылды."
    ],
    [
     "2009",
@@ -568,11 +588,11 @@ window.NS_I18N = {
    ],
    [
     "2020",
-    "Жайдарбек Кунгужинов Әлемдік каскадерлер академиясының (АҚШ) «Таурус» сыйлығын алған алғашқы қазақстандық болып, тарих жасады. Бұл беделді марапатты каскадерлердің «Оскары» деп атайды. Сыйлық «Томирис» фильміндегі трюктерді қойғаны үшін берілді."
+    "Жайдарбек Кунгужинов Әлемдік каскадерлер академиясының (АҚШ) «Таурус» сыйлығын алған алғашқы қазақстандық ретінде тарихқа енді. Бұл беделді марапатты каскадерлердің «Оскары» деп атайды. Сыйлық «Томирис» фильміндегі трюктерді қойғаны үшін берілді."
    ],
    [
     "Бүгін",
-    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Австралия, Канада, Түркия, Әзірбайжан, Ресей және Украинадан келген 86 каскадер, 40 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы жаттығу базасы."
+    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген 73 каскадер, 43 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы жаттығу базасы."
    ]
   ]
  },
@@ -650,11 +670,11 @@ window.NS_I18N = {
    ],
    [
     "What services does Nomad Stunts provide?",
-    "Stunt and fight coordination, equestrian stunts with 40 trained horses, stunt rigging and wire work, high falls, fireburns and pyrotechnics, scenic movement, and stunt performers and doubles for film, TV and commercials."
+    "Stunt and fight coordination, equestrian stunts with 43 trained horses, stunt rigging and wire work, high falls, fireburns and pyrotechnics, stage movement, and stunt performers and doubles for film, TV and commercials."
    ],
    [
     "Which films has Nomad Stunts worked on?",
-    "Nomad Stunts has worked on {projects} films and series, including Ridley Scott’s “Napoleon”, “RRR”, “Mulan”, “Marco Polo”, “Viking”, “Tomiris”, “The Expendables 2”, “47 Ronin” and “The Way Back”."
+    "Nomad Stunts has worked on more than 150 films and series, including Ridley Scott’s “Napoleon”, “RRR”, “Mulan”, “Marco Polo”, “Viking”, “Tomiris”, “The Expendables 2”, “47 Ronin” and “The Way Back”."
    ],
    [
     "Where is the Nomad Stunts training base?",
@@ -672,7 +692,7 @@ window.NS_I18N = {
   "ru": [
    [
     "Что такое Nomad Stunts?",
-    "Nomad Stunts — международная группа профессиональных каскадёров из Казахстана, основанная в 2000 году постановщиком трюков Жайдарбеком Кунгужиновым. В команде постановщики трюков, каскадёры, хорс-мастеры и риггеры; группа работает на фильмах и сериалах по всему миру."
+    "Nomad Stunts — международная группа профессиональных каскадёров из Казахстана, основанная в 2000 году постановщиком трюков Жайдарбеком Кунгужиновым. В команде постановщики трюков, каскадёры, horse-мастера и риггеры; группа работает на фильмах и сериалах по всему миру."
    ],
    [
     "Кто основал Nomad Stunts?",
@@ -680,11 +700,11 @@ window.NS_I18N = {
    ],
    [
     "Какие услуги оказывает Nomad Stunts?",
-    "Постановка трюков и боёв, конные трюки с 40 обученными лошадьми, риггинг и работа с тросовыми системами, падения с высоты, горение и пиротехника, сценическое движение, каскадёры и дублёры для кино, сериалов и рекламы."
+    "Постановка трюков и боёв, конные трюки с 43 обученными лошадьми, риггинг и работа с тросовыми системами, падения с высоты, горение и пиротехника, сценическое движение, каскадёры и дублёры для кино, сериалов и рекламы."
    ],
    [
     "В каких фильмах работали каскадёры Nomad Stunts?",
-    "Всего проектов — {projects}, среди них «Наполеон» Ридли Скотта, «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» и «Путь домой»."
+    "Более 150 проектов, среди них «Наполеон» Ридли Скотта, «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» и «Путь домой»."
    ],
    [
     "Где находится тренировочная база Nomad Stunts?",
@@ -702,7 +722,7 @@ window.NS_I18N = {
   "kk": [
    [
     "Nomad Stunts деген не?",
-    "Nomad Stunts — Қазақстандағы халықаралық кәсіби каскадерлер тобы. Оны 2000 жылы трюк қоюшы Жайдарбек Кунгужинов құрған. Командада трюк қоюшылар, каскадерлер, хорс-мастерлер және риггерлер бар, топ әлемнің түкпір-түкпіріндегі фильмдер мен сериалдарда жұмыс істейді."
+    "Nomad Stunts — Қазақстандағы халықаралық кәсіби каскадерлер тобы. Оны 2000 жылы трюк қоюшы Жайдарбек Кунгужинов құрған. Командада трюк қоюшылар, каскадерлер, horse-мастерлер және риггерлер бар, топ әлемнің түкпір-түкпіріндегі фильмдер мен сериалдарда жұмыс істейді."
    ],
    [
     "Nomad Stunts-ті кім құрды?",
@@ -710,11 +730,11 @@ window.NS_I18N = {
    ],
    [
     "Nomad Stunts қандай қызметтер көрсетеді?",
-    "Трюктер мен шайқас сахналарын қою, 40 үйретілген жылқымен атты трюктер, риггинг және арқан жүйелерімен жұмыс, биіктен құлау, жану трюктері мен пиротехника, сахналық қозғалыс, кино, сериал және жарнамаға арналған каскадерлер мен дублерлер."
+    "Трюктер мен шайқас сахналарын қою, 43 үйретілген жылқымен атты трюктер, риггинг және арқан жүйелерімен жұмыс, биіктен құлау, жану трюктері мен пиротехника, сахналық қозғалыс, кино, сериал және жарнамаға арналған каскадерлер мен дублерлер."
    ],
    [
     "Nomad Stunts каскадерлері қандай фильмдерде жұмыс істеді?",
-    "Барлығы {projects} жоба, олардың ішінде «Наполеон» (режиссері Ридли Скотт), «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» және «Путь домой»."
+    "150-ден астам жоба, олардың ішінде «Наполеон» (режиссері Ридли Скотт), «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» және «Путь домой»."
    ],
    [
     "Nomad Stunts жаттығу базасы қайда орналасқан?",
@@ -738,25 +758,25 @@ window.NS_I18N = {
    ],
    "ru": [
     "Nomad Stunts — международная группа каскадёров из Казахстана",
-    "Постановщики трюков, каскадёры, хорс-мастеры и риггеры для кино и сериалов. Группа основана в 2000 году лауреатом Taurus World Stunt Awards Жайдарбеком Кунгужиновым."
+    "Постановщики трюков, каскадёры, horse-мастера и риггеры для кино и сериалов. Группа основана в 2000 году лауреатом Taurus World Stunt Awards Жайдарбеком Кунгужиновым."
    ],
    "kk": [
     "Nomad Stunts — Қазақстандағы халықаралық каскадерлер тобы",
-    "Кино мен сериалдарға арналған трюк қоюшылар, каскадерлер, хорс-мастерлер және риггерлер. Топты 2000 жылы Taurus World Stunt Awards лауреаты Жайдарбек Кунгужинов құрған."
+    "Кино мен сериалдарға арналған трюк қоюшылар, каскадерлер, horse-мастерлер және риггерлер. Топты 2000 жылы Taurus World Stunt Awards лауреаты Жайдарбек Кунгужинов құрған."
    ]
   },
   "about": {
    "en": [
     "About Nomad Stunts — History, Services and FAQ",
-    "Nomad Stunts since 2000: company history, stunt services, the training base near Issyk with 40 trained horses, and answers to common questions."
+    "Nomad Stunts since 2000: company history, stunt services, the training base near Issyk with 43 trained horses, and answers to common questions."
    ],
    "ru": [
     "О Nomad Stunts — история, услуги и частые вопросы",
-    "История группы каскадёров Nomad Stunts с 2000 года, услуги: постановка трюков, конные трюки, риггинг, пиротехника. База под Есиком с 40 лошадьми и ответы на частые вопросы."
+    "История группы каскадёров Nomad Stunts с 2000 года, услуги: постановка трюков, конные трюки, риггинг, пиротехника. База под Есиком с 43 лошадьми и ответы на частые вопросы."
    ],
    "kk": [
     "Nomad Stunts туралы — тарихы, қызметтері және жиі сұрақтар",
-    "2000 жылдан бергі Nomad Stunts тарихы, қызметтері: трюк қою, атты трюктер, риггинг, пиротехника. Есік маңындағы 40 жылқысы бар база және жиі қойылатын сұрақтарға жауаптар."
+    "2000 жылдан бергі Nomad Stunts тарихы, қызметтері: трюк қою, атты трюктер, риггинг, пиротехника. Есік маңындағы 43 жылқысы бар база және жиі қойылатын сұрақтарға жауаптар."
    ]
   },
   "team": {
@@ -766,11 +786,11 @@ window.NS_I18N = {
    ],
    "ru": [
     "Команда — постановщики трюков и каскадёры | Nomad Stunts",
-    "Команда Nomad Stunts: основатель Жайдарбек Кунгужинов, постановщики трюков, каскадёры, хорс-мастеры и риггеры, работающие на международных кино- и телепроектах."
+    "Команда Nomad Stunts: основатель Жайдарбек Кунгужинов, постановщики трюков, каскадёры, horse-мастера и риггеры, работающие на международных кино- и телепроектах."
    ],
    "kk": [
     "Команда — трюк қоюшылар мен каскадерлер | Nomad Stunts",
-    "Nomad Stunts командасы: негізін қалаушы Жайдарбек Кунгужинов, халықаралық кино және тележобаларда жұмыс істейтін трюк қоюшылар, каскадерлер, хорс-мастерлер және риггерлер."
+    "Nomad Stunts командасы: негізін қалаушы Жайдарбек Кунгужинов, халықаралық кино және тележобаларда жұмыс істейтін трюк қоюшылар, каскадерлер, horse-мастерлер және риггерлер."
    ]
   },
   "projects": {

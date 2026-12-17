@@ -7,3 +7,4 @@ server
 Dockerfile
 .dockerignore
 data
+deploy

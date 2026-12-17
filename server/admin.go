@@ -211,7 +211,7 @@ func (a *App) personForm(w http.ResponseWriter, r *http.Request) {
 
 func (a *App) personSave(w http.ResponseWriter, r *http.Request) {
 	id := r.PathValue("id")
-	in := Person{ID: id, Name: formName(r), Hon: formL10n(r, "h")}
+	in := Person{ID: id, Name: formName(r)} // team cards show roles only; honors are for the founder
 	for _, role := range roleNames {
 		if r.FormValue("role_"+role.Key) == "1" {
 			in.Roles = append(in.Roles, role.Key)

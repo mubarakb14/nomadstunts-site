@@ -21,13 +21,14 @@
 <script type="application/ld+json">{{.JSONLD}}</script>
 {{end}}
 
-{{/* Plain-HTML copy of the page for crawlers / no-JS visitors. Hidden by CSS once JS runs. */}}
+{{/* Plain-HTML copy of the page for crawlers / no-JS visitors. Hidden by CSS once JS runs.
+   No <header> or <footer> here: app.js replaces the first header/#footer on the page with the real ones. */}}
 {{define "ssr"}}<div class="ssr">
-<header>
+<div class="ssr-head">
   <p><a href="{{(index .Nav 0).Href}}"><b>Nomad Stunts</b></a> — {{.Plain "tagline"}}</p>
   <nav>{{range $i, $n := .Nav}}{{if $i}} · {{end}}<a href="{{$n.Href}}"{{if $n.On}} aria-current="page"{{end}}>{{$n.Label}}</a>{{end}}</nav>
   <p>{{range $i, $l := .Langs}}{{if $i}} · {{end}}<a href="{{$l.Href}}" hreflang="{{$l.Lang}}" lang="{{$l.Lang}}">{{$l.Label}}</a>{{end}}</p>
-</header>
+</div>
 <main>
 {{if eq .Page "home"}}
   <h1>{{.Title}}</h1>
@@ -35,11 +36,13 @@
   <h2>{{.T "intro_t"}}</h2>
   <p>{{.T "intro_p"}}</p>
   <ul>
-    <li>2000 — {{.T "st1"}}</li><li>86 — {{.T "st2"}}</li><li>40 — {{.T "st3"}}</li><li>{{len .C.Films}}+ — {{.T "st4"}}</li>
+    <li>2000 — {{.T "st1"}}</li><li>{{.StuntPerformers}} — {{.T "st2"}}</li><li>{{.Horses}} — {{.T "st3"}}</li><li>{{.ProjectsTotal}} — {{.T "st4"}}</li>
   </ul>
   <h2>{{.T "srv_t"}}</h2>
   {{range .Services}}<h3>{{index . 0}}</h3><p>{{index . 1}}</p>{{end}}
   {{template "founder" .}}
+  <h2>{{.T "intl_t"}}</h2>
+  <p>{{.T "intl_p"}}</p>
   <h2>{{.T "team_t"}}</h2>
   <ul>{{$p := .}}{{range .TopTeam}}<li>{{.Name.In $p.Lang}} — {{$p.Roles .Roles}}</li>{{end}}</ul>
   <p><a href="{{(index .Nav 2).Href}}">{{.T "team_all"}}</a></p>
