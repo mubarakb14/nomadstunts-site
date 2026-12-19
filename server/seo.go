@@ -533,11 +533,11 @@ func (a *App) llms(full bool) http.HandlerFunc {
 		}
 		fmt.Fprintf(&b, "- Founded: 2000, Kazakhstan\n- Founder: %s — %s\n", c.Founder.Name.In("en"), c.Founder.Role.In("en"))
 		fmt.Fprintf(&b, "- Team: %d stunt performers and %d trained stunt horses; %d people on the team page (stunt coordinators, stunt performers, horse masters, riggers)\n", stuntPerformers, horses, teamSize(c))
-		fmt.Fprintf(&b, "- Training base: %s\n- Projects: %s films and series (%d listed on the site), including %s\n", c.Contacts.Base.In("en"), projectsTotal, len(c.Films), strings.Join(feat, ", "))
+		fmt.Fprintf(&b, "- Stunt base: %s\n- Projects: %s films and series (%d listed on the site), including %s\n", c.Contacts.Base.In("en"), projectsTotal, len(c.Films), strings.Join(feat, ", "))
 		fmt.Fprintf(&b, "- Worked with: %s\n- Services: %s\n", strings.Join(i.Stars["en"], ", "), strings.Join(servicesTitles(i, "en"), ", "))
 		fmt.Fprintf(&b, "- Contacts: %s; %s\n\n## Pages\n\n", strings.Join(c.Contacts.Phones, ", "), c.Contacts.Email)
-		descs := map[string]string{"home": "overview", "about": "history, services, training base, FAQ", "team": "founder and full team with roles",
-			"projects": "all films and series by year", "gallery": "behind-the-scenes photos", "contacts": "phones, email, training base location"}
+		descs := map[string]string{"home": "overview", "about": "history, services, stunt base, FAQ", "team": "founder and full team with roles",
+			"projects": "all films and series by year", "gallery": "behind-the-scenes photos", "contacts": "phones, email, stunt base location"}
 		for _, pg := range pageOrder {
 			fmt.Fprintf(&b, "- [%s](%s): %s\n", i.SEO[pg]["en"][0], pageURL(base, pg, "en"), descs[pg])
 		}

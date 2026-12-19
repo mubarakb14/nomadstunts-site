@@ -93,9 +93,9 @@ window.NS_I18N = {
    "en": "Our history"
   },
   "hist_cap": {
-   "kk": "Жаттығу базасы, Алматы облысы, Есік қаласының маңы",
-   "ru": "Тренировочная база возле Есика, Алматинская область",
-   "en": "Training base near Issyk, Almaty Region"
+   "kk": "Актерлер мен каскадерлерді даярлауға және түрлі трюк сахналарына арналған каскадерлік база, Есік қаласының маңы, Алматы облысы",
+   "ru": "Каскадёрская база для подготовки актёров, каскадёров и различных трюковых сцен возле города Есик, Алматинская область",
+   "en": "Stunt base for training actors and stunt performers and for all kinds of stunt scenes, near Issyk, Almaty Region"
   },
   "f_eye": {
    "kk": "Негізін қалаушы",
@@ -273,9 +273,9 @@ window.NS_I18N = {
    "en": "Write to us"
   },
   "c_base": {
-   "kk": "Жаттығу базасы",
-   "ru": "Тренировочная база",
-   "en": "Training base"
+   "kk": "Каскадерлік база",
+   "ru": "Каскадёрская база",
+   "en": "Stunt base"
   },
   "c_soc": {
    "kk": "Әлеуметтік желілер",
@@ -328,9 +328,9 @@ window.NS_I18N = {
    "en": "International team"
   },
   "intl_p": {
-   "kk": "Nomad Stunts — әр елдің каскадерлерінен құралған халықаралық команда. Команданың негізі — Қазақстан, кеңсеміз де осында орналасқан. Сондай-ақ құрамымызда Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген каскадерлер бар: біз кез келген жобаның міндетіне сай халықаралық құрам жинаймыз.",
-   "ru": "Международная команда Nomad Stunts состоит из каскадёров разных стран. Основа команды — Казахстан, здесь же находится наш офис. Также в Nomad Stunts есть каскадёры из Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции: мы собираем международный состав под любую задачу проекта.",
-   "en": "Nomad Stunts is an international team of stunt performers from different countries. Its core is in Kazakhstan, where our office is based, and the team also includes performers from Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France. We put together an international crew for whatever a project needs."
+   "kk": "Nomad Stunts — әр елдің каскадерлерінен құралған халықаралық команда. Команданың негізі — Қазақстан, кеңсеміз де осында орналасқан. Сондай-ақ құрамымызда Қырғызстан, Австралия, Канада, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген каскадерлер бар: біз кез келген жобаның міндетіне сай халықаралық құрам жинаймыз.",
+   "ru": "Международная команда Nomad Stunts состоит из каскадёров разных стран. Основа команды — Казахстан, здесь же находится наш офис. Также в Nomad Stunts есть каскадёры из Кыргызстана, Австралии, Канады, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции: мы собираем международный состав под любую задачу проекта.",
+   "en": "Nomad Stunts is an international team of stunt performers from different countries. Its core is in Kazakhstan, where our office is based, and the team also includes performers from Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France. We put together an international crew for whatever a project needs."
   }
  },
  "services": [
@@ -365,14 +365,14 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "card/82219_212255_14.webp",
+   "img": "card/svc-rigging-studio.webp",
    "en": [
     "Stunt rigging",
     "The Nomad Stunts rigging team delivers high-quality, safe wire and suspension scenes for any project. It has extensive experience on international film productions, shows and commercials, and a range of advanced equipment."
    ],
    "ru": [
     "Риггинг",
-    "Группа риггеров в команде Nomad Stunts обеспечит любому проекту качественные и безопасные сцены с подвесными системами. У группы большой опыт работы на иностранных кинопроектах, шоу и в рекламе, а также различное передовое оборудование."
+    "Группа риггеров в команде Nomad Stunts обеспечит любому проекту качественные и безопасные сцены с подвесными системами. У группы большой опыт работы на иностранных кинопроектах, шоу и в рекламе, а также имеется различное передовое оборудование."
    ],
    "kk": [
     "Риггинг",
@@ -397,15 +397,15 @@ window.NS_I18N = {
   {
    "img": "card/svc-fire-car-hit.webp",
    "en": [
-    "High falls & fireburns",
+    "Vehicle stunts, falls & fire burns",
     "High falls, all kinds of fire burns, underwater work, vehicle stunts and pyrotechnics are an essential part of what we do."
    ],
    "ru": [
-    "Падения и огонь",
+    "Трюки с техникой, падения, горение",
     "Высотные падения, разные виды горения, работа под водой, с техникой и пиротехникой — неотъемлемая часть нашей работы."
    ],
    "kk": [
-    "Құлау және от",
+    "Техникамен трюктер, құлау, жану",
     "Биіктен құлау, жанудың түрлі түрлері, су астындағы жұмыс, техникамен және пиротехникамен жұмыс — біздің жұмысымыздың ажырамас бөлігі."
    ],
    "imgs": [
@@ -415,7 +415,7 @@ window.NS_I18N = {
    ]
   },
   {
-   "img": "card/svc-stunt-team.webp",
+   "img": "card/svc-octagon.webp",
    "en": [
     "Stunt performers",
     "The Nomad Stunts team includes many professional athletes skilled in wrestling, Muay Thai, taekwondo, MMA, boxing, acrobatics and more."
@@ -475,9 +475,9 @@ window.NS_I18N = {
   ],
   [
    "2239_714086_17.webp",
-   "High falls (including the fall of a burning man)",
-   "Падения с высоты (в том числе горящего человека)",
-   "Биіктен құлау (соның ішінде жанып жатқан адамның)"
+   "Falls from various heights, underwater work",
+   "Падения с различных высот, работа под водой",
+   "Әртүрлі биіктен құлау, су астындағы жұмыс"
   ]
  ],
  "history": {
@@ -488,11 +488,11 @@ window.NS_I18N = {
    ],
    [
     "2003",
-    "At the invitation of Kazakhfilm studio, Nomad Stunts took part in the large-scale historical film “Nomad”. Zhaidarbek Kunguzhinov was invited to be assistant stunt coordinator and stunt double for Mark Dacascos and Jason Scott Lee."
+    "At the invitation of Kazakhfilm studio, Nomad Stunts took part in the large-scale historical film “Nomad”. Zhaidarbek Kunguzhinov was invited to be assistant stunt coordinator and stunt double for Mark Dacascos, Jason Scott Lee, Jay Hernandez and Kuno Becker."
    ],
    [
     "2007",
-    "“Mongol”, directed by Sergei Bodrov, was released, with Zhaidarbek Kunguzhinov as stunt coordinator, stunt performer and stunt double of the leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide recognition."
+    "“Mongol”, directed by Sergei Bodrov, was released. Zhaidarbek Kunguzhinov was invited onto it as action director and was also the stunt double for the two leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide recognition."
    ],
    [
     "2009",
@@ -516,7 +516,7 @@ window.NS_I18N = {
    ],
    [
     "Today",
-    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a special training base near the town of Issyk in Almaty Region."
+    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a dedicated stunt base near the town of Issyk in Almaty Region."
    ]
   ],
   "ru": [
@@ -526,11 +526,11 @@ window.NS_I18N = {
    ],
    [
     "2003",
-    "По приглашению студии «Казахфильм» каскадёры Nomad Stunts приняли участие в съёмках масштабной исторической картины «Кочевник». Жайдарбек Кунгужинов получил предложение стать ассистентом постановщика трюков, а также дублёром Марка Дакаскоса и Джейсона Скотта Ли."
+    "По приглашению студии «Казахфильм» каскадёры Nomad Stunts приняли участие в съёмках масштабной исторической картины «Кочевник». Жайдарбек Кунгужинов получил предложение стать ассистентом постановщика трюков, а также дублёром Марка Дакаскоса, Джейсона Скотта Ли, Джея Эрнандеса и Куно Беккера."
    ],
    [
     "2007",
-    "На экраны вышел фильм Сергея Бодрова-старшего «Монгол», в котором Жайдарбек Кунгужинов выступил постановщиком трюков, каскадёром и дублёром главных героев. Зрелищные экшен-сцены получили высокую оценку профессионалов киноиндустрии, и с этого периода казахстанские каскадёры стали известны во всём мире."
+    "На экраны вышел фильм Сергея Бодрова-старшего «Монгол», куда Жайдарбека Кунгужинова пригласили в качестве экшен-директора. Также он был каскадёром-дублёром двух главных героев. Зрелищные экшен-сцены получили высокую оценку профессионалов киноиндустрии, и с этого периода казахстанские каскадёры стали известны во всём мире."
    ],
    [
     "2009",
@@ -554,7 +554,7 @@ window.NS_I18N = {
    ],
    [
     "Сегодня",
-    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 73 каскадёра из Казахстана, Кыргызстана, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции, 43 обученные трюковые лошади и специальная тренировочная база недалеко от города Есик в Алматинской области."
+    "За годы существования группы каскадёрам Nomad Stunts удалось поработать с такими звёздами мирового кино, как Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг. Сегодня Nomad Stunts — это 73 каскадёра из Казахстана, Кыргызстана, Австралии, Канады, Болгарии, Турции, Украины, Карачаево-Черкесии и Франции, 43 обученные трюковые лошади и специальная каскадёрская база недалеко от города Есик в Алматинской области."
    ]
   ],
   "kk": [
@@ -564,11 +564,11 @@ window.NS_I18N = {
    ],
    [
     "2003",
-    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсіріліміне қатысты. Жайдарбек Кунгужиновке трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос пен Джейсон Скотт Лидің дублері болу ұсынылды."
+    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсіріліміне қатысты. Жайдарбек Кунгужиновке трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос, Джейсон Скотт Ли, Джей Эрнандес және Куно Беккердің дублері болу ұсынылды."
    ],
    [
     "2007",
-    "Сергей Бодров-үлкеннің «Моңғол» фильмі экранға шықты: онда Жайдарбек Кунгужинов трюк қоюшы, каскадер және басты кейіпкерлердің дублері болды. Әсерлі экшн-сахналар киноиндустрия мамандарының жоғары бағасын алып, осы кезеңнен бастап қазақстандық каскадерлер бүкіл әлемге танылды."
+    "Сергей Бодров-үлкеннің «Моңғол» фильмі экранға шықты: оған Жайдарбек Кунгужинов экшн-режиссер ретінде шақырылды, сондай-ақ ол екі басты кейіпкердің каскадер-дублері болды. Әсерлі экшн-сахналар киноиндустрия мамандарының жоғары бағасын алып, осы кезеңнен бастап қазақстандық каскадерлер бүкіл әлемге танылды."
    ],
    [
     "2009",
@@ -592,7 +592,7 @@ window.NS_I18N = {
    ],
    [
     "Бүгін",
-    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген 73 каскадер, 43 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы жаттығу базасы."
+    "Топ жұмыс істеген жылдар ішінде Nomad Stunts каскадерлері Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео, Сирша Ронан, Сэмюэл Л. Джексон, Натали Портман, Лю Ифэй, Шон Бин, Эд Харрис, Брюс Уиллис, Джейсон Стейтем, Таданобу Асано, Арнольд Шварценеггер, Джет Ли, Донни Йен, Том Ву, Бенедикт Вонг сияқты әлем киносының жұлдыздарымен жұмыс істеді. Бүгінде Nomad Stunts — Қазақстан, Қырғызстан, Австралия, Канада, Болгария, Түркия, Украина, Қарашай-Шеркесия және Франциядан келген 73 каскадер, 43 үйретілген трюк жылқысы және Алматы облысы, Есік қаласының маңындағы арнайы каскадерлік база."
    ]
   ]
  },
@@ -677,7 +677,7 @@ window.NS_I18N = {
     "Nomad Stunts has worked on more than 150 films and series, including Ridley Scott’s “Napoleon”, “RRR”, “Mulan”, “Marco Polo”, “Viking”, “Tomiris”, “The Expendables 2”, “47 Ronin” and “The Way Back”."
    ],
    [
-    "Where is the Nomad Stunts training base?",
+    "Where is the Nomad Stunts base?",
     "{base}"
    ],
    [
@@ -707,7 +707,7 @@ window.NS_I18N = {
     "Более 150 проектов, среди них «Наполеон» Ридли Скотта, «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» и «Путь домой»."
    ],
    [
-    "Где находится тренировочная база Nomad Stunts?",
+    "Где находится каскадёрская база Nomad Stunts?",
     "{base}"
    ],
    [
@@ -737,7 +737,7 @@ window.NS_I18N = {
     "150-ден астам жоба, олардың ішінде «Наполеон» (режиссері Ридли Скотт), «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» және «Путь домой»."
    ],
    [
-    "Nomad Stunts жаттығу базасы қайда орналасқан?",
+    "Nomad Stunts каскадерлік базасы қайда орналасқан?",
     "{base}"
    ],
    [
@@ -768,7 +768,7 @@ window.NS_I18N = {
   "about": {
    "en": [
     "About Nomad Stunts — History, Services and FAQ",
-    "Nomad Stunts since 2000: company history, stunt services, the training base near Issyk with 43 trained horses, and answers to common questions."
+    "Nomad Stunts since 2000: company history, stunt services, the stunt base near Issyk with 43 trained horses, and answers to common questions."
    ],
    "ru": [
     "О Nomad Stunts — история, услуги и частые вопросы",
@@ -824,15 +824,15 @@ window.NS_I18N = {
   "contacts": {
    "en": [
     "Contact Nomad Stunts — Book Stunt Performers",
-    "Contact Nomad Stunts for productions, stunt coordination and casting: phone, email and the training base near Issyk, Almaty Region, Kazakhstan."
+    "Contact Nomad Stunts for productions, stunt coordination and casting: phone, email and the stunt base near Issyk, Almaty Region, Kazakhstan."
    ],
    "ru": [
     "Контакты Nomad Stunts — заказать каскадёров",
-    "Свяжитесь с Nomad Stunts по вопросам съёмок, постановки трюков и кастинга: телефоны, email и тренировочная база под Есиком, Алматинская область."
+    "Свяжитесь с Nomad Stunts по вопросам съёмок, постановки трюков и кастинга: телефоны, email и каскадёрская база под Есиком, Алматинская область."
    ],
    "kk": [
     "Nomad Stunts байланыстары — каскадерлерге тапсырыс",
-    "Түсірілім, трюк қою және кастинг бойынша Nomad Stunts-пен байланысыңыз: телефондар, email және Алматы облысы, Есік маңындағы жаттығу базасы."
+    "Түсірілім, трюк қою және кастинг бойынша Nomad Stunts-пен байланысыңыз: телефондар, email және Алматы облысы, Есік маңындағы каскадерлік база."
    ]
   }
  }
