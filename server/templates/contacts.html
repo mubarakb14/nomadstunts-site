@@ -6,7 +6,7 @@
   <label><span>Телефоны — каждый с новой строки</span>
     <textarea name="phones" rows="3" placeholder="+7 701 715 26 44">{{lines .Data.Phones}}</textarea></label>
   <label><span>Email</span><input name="email" type="email" value="{{.Data.Email}}"></label>
-  {{template "l10n" dict "name" "base" "label" "Тренировочная база — описание" "v" .Data.Base "area" true "rows" 2}}
+  {{template "l10n" dict "name" "base" "label" "Каскадёрская база — описание" "v" .Data.Base "area" true "rows" 2}}
   <label><span>Ссылка на карту (2ГИС, Google Maps)</span><input name="map" value="{{.Data.Map}}" placeholder="https://2gis.kz/…"></label>
   <button class="btn">Сохранить</button>
 </form>
