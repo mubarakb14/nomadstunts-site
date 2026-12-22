@@ -9,7 +9,8 @@ out=$(mkdir -p "${1:-deploy/plesk/out}" && cd "${1:-deploy/plesk/out}" && pwd)
 rm -rf "$out/docroot" "$out/site"
 mkdir -p "$out/docroot/cgi-bin" "$out/site/assets"
 (cd server && CGO_ENABLED=0 GOOS="${GOOS:-linux}" GOARCH="${GOARCH:-amd64}" \
-	go build -trimpath -ldflags="-s -w" -o "$out/docroot/cgi-bin/nomad.cgi" .)
+	go build -trimpath -ldflags="-s -w" -o "$out/docroot/cgi-bin/nomad" .)
+install -m 755 deploy/plesk/nomad.cgi "$out/docroot/cgi-bin/nomad.cgi"
 cp -R assets upload favicon.ico "$out/docroot/"
 rm "$out/docroot/assets/data.js" # served by the program; a file here would hide admin edits
 cp deploy/plesk/htaccess "$out/docroot/.htaccess"
