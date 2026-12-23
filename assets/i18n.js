@@ -55,7 +55,7 @@ window.NS_I18N = {
   "intro_p": {
    "kk": "Nomad Stunts — <strong>халықаралық кәсіби каскадерлер тобы</strong>. Оны 2000 жылы Taurus World Stunt Awards лауреаты, трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері <strong>Жайдарбек Кунгужинов</strong> құрды. Командада әлемнің түкпір-түкпірінен келген трюк қоюшылар, каскадерлер, horse-мастерлер, риггерлер мен fight-мастерлер бар.",
    "ru": "Nomad Stunts — <strong>международная группа профессиональных каскадёров</strong>, которую в 2000 году основал лауреат Taurus World Stunt Awards, постановщик трюков, каскадёр и заслуженный деятель Республики Казахстан <strong>Жайдарбек Кунгужинов</strong>. В команде — постановщики трюков, каскадёры, horse-мастера, риггеры и fight-мастера со всего мира.",
-   "en": "Nomad Stunts is an <strong>international action company</strong> established in 2000 by the Taurus World Stunt Awards winner, stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan, <strong>Zhaidarbek Kunguzhinov</strong>. Our team unites stunt coordinators, stunt performers, horse masters, riggers and fight choreographers from around the world."
+   "en": "Nomad Stunts is an <strong>international action company</strong> established in 2000 by the Taurus World Stunt Awards winner, stunt coordinator, stunt performer and Honored Worker of the Republic of Kazakhstan, <strong>Zhaidarbek Kunguzhinov</strong>. Our team unites stunt coordinators, stunt performers, horse masters, riggers and fight choreographers from around the world."
   },
   "st1": {
    "kk": "Құрылған жылы",
@@ -105,7 +105,7 @@ window.NS_I18N = {
   "f_p": {
    "kk": "Трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері. 2020 жылы «Томирис» фильміндегі үздік трюк қойылымы үшін Taurus World Stunt Awards сыйлығын алған алғашқы қазақстандық атанды. Hitz International халықаралық каскадерлер командасының мүшесі.",
    "ru": "Постановщик трюков, каскадёр, заслуженный деятель Республики Казахстан. В 2020 году стал первым казахстанцем, получившим премию Taurus World Stunt Awards за лучшую постановку трюков в фильме «Томирис». Член международной каскадёрской команды Hitz International.",
-   "en": "Stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win the Taurus World Stunt Awards for the best stunt coordination in “Tomiris”. Member of the Hitz International stunt team."
+   "en": "Stunt coordinator, stunt performer and Honored Worker of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win a Taurus World Stunt Award for best stunt coordination in “Tomiris”. Member of the Hitz International stunt team."
   },
   "aw2": {
    "kk": "Taurus номинанты 2017 · «Викинг»",
@@ -153,7 +153,7 @@ window.NS_I18N = {
    "en": "Full profile"
   },
   "worked": {
-   "kk": "Біз жұмыс істеген жұлдыздар",
+   "kk": "Біз бірге жұмыс істеген жұлдыздар",
    "ru": "Звёзды, с которыми мы работали",
    "en": "Stars we have worked with"
   },
@@ -190,7 +190,7 @@ window.NS_I18N = {
   "honours": {
    "kk": "Марапаттар мен жетістіктер",
    "ru": "Награды и достижения",
-   "en": "Honors and affiliations"
+   "en": "Awards and achievements"
   },
   "year": {
    "kk": "Жыл",
@@ -405,8 +405,8 @@ window.NS_I18N = {
     "Высотные падения, разные виды горения, работа под водой, с техникой и пиротехникой — неотъемлемая часть нашей работы."
    ],
    "kk": [
-    "Техникамен трюктер, құлау, жану",
-    "Биіктен құлау, жанудың түрлі түрлері, су астындағы жұмыс, техникамен және пиротехникамен жұмыс — біздің жұмысымыздың ажырамас бөлігі."
+    "Техникамен орындалатын трюктер, құлау, жану",
+    "Биіктен құлау, түрлі жану трюктері, су астындағы жұмыс, техникамен және пиротехникамен жұмыс — біздің жұмысымыздың ажырамас бөлігі."
    ],
    "imgs": [
     "card/svc-fire-car-hit.webp",
@@ -451,7 +451,7 @@ window.NS_I18N = {
   ],
   [
    "93344_329872_17.webp",
-   "Fireburns",
+   "Fire burns",
    "Горение",
    "Жану трюктері"
   ],
@@ -469,7 +469,7 @@ window.NS_I18N = {
   ],
   [
    "53033_393953_17.webp",
-   "Choreography and performance of battle scenes (with various types of weapons)",
+   "Choreography and performance of fight scenes (with various types of weapons)",
    "Постановка и исполнение боевых сцен (с разными видами оружия)",
    "Шайқас сахналарын қою және орындау (әртүрлі қарумен)"
   ],
@@ -484,19 +484,19 @@ window.NS_I18N = {
   "en": [
    [
     "2000",
-    "Nomad Stunts is an international action company, established in 2000 by the Honored Artist of the Republic of Kazakhstan, stunt coordinator and stunt performer Zhaidarbek Kunguzhinov."
+    "Nomad Stunts is an international action company, established in 2000 by the Honored Worker of the Republic of Kazakhstan, stunt coordinator and stunt performer Zhaidarbek Kunguzhinov."
    ],
    [
     "2003",
-    "At the invitation of Kazakhfilm studio, Nomad Stunts took part in the large-scale historical film “Nomad”. Zhaidarbek Kunguzhinov was invited to be assistant stunt coordinator and stunt double for Mark Dacascos, Jason Scott Lee, Jay Hernandez and Kuno Becker."
+    "At the invitation of the Kazakhfilm studio, Nomad Stunts took part in the large-scale historical film “Nomad”. Zhaidarbek Kunguzhinov was invited to be assistant stunt coordinator and stunt double for Mark Dacascos, Jason Scott Lee, Jay Hernandez and Kuno Becker."
    ],
    [
     "2007",
-    "“Mongol”, directed by Sergei Bodrov, was released. Zhaidarbek Kunguzhinov was invited onto it as action director and was also the stunt double for the two leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide recognition."
+    "“Mongol”, directed by Sergei Bodrov, was released. Zhaidarbek Kunguzhinov was invited to join the film as action director and was also the stunt double for the two leading characters. Its action scenes received rave reviews from film industry professionals, and from that moment the Kazakhstan stunt team gained worldwide recognition."
    ],
    [
     "2009",
-    "Since 2009 Nomad Stunts has been a regular participant in large-scale national and Hollywood productions: Mulan, Tomiris, The Way Back, The Expendables 2, 47 Ronin, Conan the Barbarian, and the popular TV series Warrior, Marco Polo and Resurrection: Ertuğrul. The full filmography is <a href=\"projects\">here</a>."
+    "Since 2009 Nomad Stunts has been a regular participant in large-scale Kazakh and Hollywood productions: Mulan, Tomiris, The Way Back, The Expendables 2, 47 Ronin, Conan the Barbarian, Myn Bala and Tobol. The full filmography is <a href=\"projects\">here</a>."
    ],
    [
     "2015",
@@ -504,19 +504,19 @@ window.NS_I18N = {
    ],
    [
     "2017",
-    "Zhaidarbek Kunguzhinov was nominated for the Taurus World Stunt Awards for his work on “Viking”."
+    "Zhaidarbek Kunguzhinov was nominated for a Taurus World Stunt Award for his work on “Viking”."
    ],
    [
     "2018",
-    "Zhaidarbek Kunguzhinov and Nomad Stunts were included in the KINES Kazakh Book of Records. Zhaidarbek also became a holder of the Kurmet Order, a state award of Kazakhstan."
+    "Zhaidarbek Kunguzhinov and Nomad Stunts were included in the KINES Kazakh Book of Records. Zhaidarbek was also awarded the Kurmet Order, a state award of Kazakhstan."
    ],
    [
     "2020",
-    "Zhaidarbek Kunguzhinov made history by becoming the first Kazakhstan national to win the prestigious Taurus World Stunt Awards (USA), known as the stunt performers’ Oscars, for the action in “Tomiris”."
+    "Zhaidarbek Kunguzhinov made history by becoming the first Kazakhstan national to win a Taurus World Stunt Award (USA), the prestigious prize known as the stunt Oscar, for the action in “Tomiris”."
    ],
    [
     "Today",
-    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today the team is 73 stunt performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a dedicated stunt base near the town of Issyk in Almaty Region."
+    "Over the years Nomad Stunts has worked with global stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh, Saoirse Ronan, Samuel L. Jackson, Natalie Portman, Liu Yifei, Sean Bean, Ed Harris, Bruce Willis, Jason Statham, Tadanobu Asano, Arnold Schwarzenegger, Jet Li, Donnie Yen, Tom Wu and Benedict Wong. Today Nomad Stunts has 73 stunt performers from Kazakhstan, Kyrgyzstan, Australia, Canada, Bulgaria, Turkey, Ukraine, Karachay-Cherkessia and France, 43 trained stunt horses and a dedicated stunt base near the town of Issyk in Almaty Region."
    ]
   ],
   "ru": [
@@ -564,7 +564,7 @@ window.NS_I18N = {
    ],
    [
     "2003",
-    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсіріліміне қатысты. Жайдарбек Кунгужиновке трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос, Джейсон Скотт Ли, Джей Эрнандес және Куно Беккердің дублері болу ұсынылды."
+    "«Қазақфильм» киностудиясының шақыруымен Nomad Stunts каскадерлері «Көшпенділер» атты ауқымды тарихи фильмнің түсіріліміне қатысты. Жайдарбек Кунгужиновқа трюк қоюшының ассистенті, сондай-ақ Марк Дакаскос, Джейсон Скотт Ли, Джей Эрнандес және Куно Беккердің дублері болу ұсынылды."
    ],
    [
     "2007",
@@ -662,15 +662,15 @@ window.NS_I18N = {
   "en": [
    [
     "What is Nomad Stunts?",
-    "Nomad Stunts is an international action company from Kazakhstan, established in 2000 by stunt coordinator Zhaidarbek Kunguzhinov. The team brings together stunt coordinators, stunt performers, horse masters and riggers and works on films and series around the world."
+    "Nomad Stunts is an international action company from Kazakhstan, established in 2000 by stunt coordinator Zhaidarbek Kunguzhinov. The team brings together stunt coordinators, stunt performers, horse masters and riggers, and works on films and series around the world."
    ],
    [
     "Who founded Nomad Stunts?",
-    "Zhaidarbek Kunguzhinov — stunt coordinator, stunt performer and Honored Artist of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win the Taurus World Stunt Awards, for the action in “Tomiris”. He is a member of the Hitz International Action Team."
+    "Zhaidarbek Kunguzhinov is a stunt coordinator, stunt performer and Honored Worker of the Republic of Kazakhstan. In 2020 he became the first Kazakhstan national to win a Taurus World Stunt Award for the action in “Tomiris”. He is a member of the Hitz International Action Team."
    ],
    [
     "What services does Nomad Stunts provide?",
-    "Stunt and fight coordination, equestrian stunts with 43 trained horses, stunt rigging and wire work, high falls, fireburns and pyrotechnics, stage movement, and stunt performers and doubles for film, TV and commercials."
+    "Stunt and fight coordination, equestrian stunts with 43 trained horses, stunt rigging and wire work, high falls, fire burns and pyrotechnics, stage movement, and stunt performers and doubles for film, TV and commercials."
    ],
    [
     "Which films has Nomad Stunts worked on?",
@@ -682,7 +682,7 @@ window.NS_I18N = {
    ],
    [
     "Does Nomad Stunts work outside Kazakhstan?",
-    "Yes. Nomad Stunts works on national and Hollywood productions and has worked with stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh and Samuel L. Jackson."
+    "Yes. Nomad Stunts works on Kazakh and Hollywood productions and has worked with stars such as Keanu Reeves, Colin Farrell, Joaquin Phoenix, Michelle Yeoh and Samuel L. Jackson."
    ],
    [
     "How do I book Nomad Stunts for a production?",
@@ -725,12 +725,12 @@ window.NS_I18N = {
     "Nomad Stunts — Қазақстандағы халықаралық кәсіби каскадерлер тобы. Оны 2000 жылы трюк қоюшы Жайдарбек Кунгужинов құрған. Командада трюк қоюшылар, каскадерлер, horse-мастерлер және риггерлер бар, топ әлемнің түкпір-түкпіріндегі фильмдер мен сериалдарда жұмыс істейді."
    ],
    [
-    "Nomad Stunts-ті кім құрды?",
+    "Nomad Stunts-ты кім құрды?",
     "Жайдарбек Кунгужинов — трюк қоюшы, каскадер, Қазақстан Республикасының еңбек сіңірген қайраткері. 2020 жылы «Томирис» фильміндегі экшн үшін Taurus World Stunt Awards сыйлығын алған алғашқы қазақстандық атанды. Hitz International халықаралық трюк қоюшылар тобының мүшесі."
    ],
    [
     "Nomad Stunts қандай қызметтер көрсетеді?",
-    "Трюктер мен шайқас сахналарын қою, 43 үйретілген жылқымен атты трюктер, риггинг және арқан жүйелерімен жұмыс, биіктен құлау, жану трюктері мен пиротехника, сахналық қозғалыс, кино, сериал және жарнамаға арналған каскадерлер мен дублерлер."
+    "Трюктер мен шайқас сахналарын қою, 43 үйретілген жылқымен орындалатын трюктер, риггинг және арқан жүйелерімен жұмыс, биіктен құлау, жану трюктері мен пиротехника, сахналық қозғалыс, кино, сериал және жарнамаға арналған каскадерлер мен дублерлер."
    ],
    [
     "Nomad Stunts каскадерлері қандай фильмдерде жұмыс істеді?",
@@ -745,7 +745,7 @@ window.NS_I18N = {
     "Иә. Топ отандық және Голливуд жобаларына қатысады, Киану Ривз, Колин Фаррелл, Хоакин Феникс, Мишель Йео және Сэмюэл Л. Джексон сияқты жұлдыздармен жұмыс істеген."
    ],
    [
-    "Nomad Stunts-ті түсірілімге қалай шақыруға болады?",
+    "Nomad Stunts-ты түсірілімге қалай шақыруға болады?",
     "{phones} нөміріне қоңырау шалыңыз немесе {email} поштасына жазыңыз. Команда әлемнің кез келген нүктесіндегі жобаларға барады."
    ]
   ]
@@ -775,8 +775,8 @@ window.NS_I18N = {
     "История группы каскадёров Nomad Stunts с 2000 года, услуги: постановка трюков, конные трюки, риггинг, пиротехника. База под Есиком с 43 лошадьми и ответы на частые вопросы."
    ],
    "kk": [
-    "Nomad Stunts туралы — тарихы, қызметтері және жиі сұрақтар",
-    "2000 жылдан бергі Nomad Stunts тарихы, қызметтері: трюк қою, атты трюктер, риггинг, пиротехника. Есік маңындағы 43 жылқысы бар база және жиі қойылатын сұрақтарға жауаптар."
+    "Nomad Stunts туралы — тарихы, қызметтері және жиі қойылатын сұрақтар",
+    "2000 жылдан бергі Nomad Stunts тарихы, қызметтері: трюк қою, атпен орындалатын трюктер, риггинг, пиротехника. Есік маңындағы 43 жылқысы бар база және жиі қойылатын сұрақтарға жауаптар."
    ]
   },
   "team": {
@@ -804,7 +804,7 @@ window.NS_I18N = {
    ],
    "kk": [
     "Жобалар — фильмдер мен сериалдар | Nomad Stunts",
-    "Nomad Stunts трюктері бар фильмдер мен сериалдар: «Наполеон», «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2» және басқалары — жылдар бойынша толық тізім."
+    "Nomad Stunts трюктері бар фильмдер мен сериалдар: «Наполеон», «RRR», «Мулан», «Марко Поло», «Викинг», «Томирис», «Неудержимые 2», «47 ронинов» және басқалары — жылдар бойынша толық тізім."
    ]
   },
   "gallery": {
@@ -818,7 +818,7 @@ window.NS_I18N = {
    ],
    "kk": [
     "Фотогалерея — түсірілім кадрлары | Nomad Stunts",
-    "Nomad Stunts түсірілім алаңдары мен жаттығуларынан суреттер: атты әскер шайқастары, атты трюктер, жекпе-жектер және халықаралық жобалардағы риггинг."
+    "Nomad Stunts түсірілім алаңдары мен жаттығуларынан суреттер: атты әскер шайқастары, атпен орындалатын трюктер, жекпе-жектер және халықаралық жобалардағы риггинг."
    ]
   },
   "contacts": {
